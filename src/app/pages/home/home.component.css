@@ -8,6 +8,10 @@
   text-wrap: pretty;
 }
 
+#work {
+  padding-top: 72px;
+}
+
 h2 {
   margin: 0 0 24px;
   font-size: 40px;

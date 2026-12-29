@@ -1,11 +1,11 @@
 <p class="about wrap" data-aos="fade-up">{{ "apresentation" | translate }}</p>
 
+<app-projects [projects]="'projects' | translate"></app-projects>
+
 <section id="work" class="wrap">
   <h2>{{ "ui.work" | translate }}</h2>
   <app-experience *ngFor="let key of experiences" [experience]="key | translate"></app-experience>
 </section>
-
-<app-projects [projects]="'projects' | translate"></app-projects>
 
 <app-courses
   [courses]="'courses' | translate"

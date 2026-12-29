@@ -54,6 +54,7 @@
         "media": "your-virtual-trainer.mp4",
         "speed": 0.4,
         "poster": "your-virtual-trainer.jpg",
+        "url": "https://yourvirtualtrainer.web.app/",
         "credit": {
           "text": "Exercise images © Gym visual",
           "url": "https://gymvisual.com/"
@@ -73,6 +74,21 @@
         "media": "farol-da-bruxa.mp4",
         "poster": "farol-da-bruxa.jpg",
         "url": "https://faroldabruxa.web.app"
+      },
+      {
+        "name": "Agile Team Poker",
+        "description": "Agile Team Poker is a free, real-time card game where a team secretly votes on how it feels about 20 statements on the way it works and where each one is heading, then reveals the cards and gets a report. It is used by agile teams and the people who facilitate them, such as Scrum Masters, to assess team health and decide what to discuss and improve.",
+        "since": "Since October 2024",
+        "technologies": [
+          "React 18",
+          "TypeScript",
+          "Material UI 6",
+          "Firebase",
+          "GitHub Actions"
+        ],
+        "media": "agile-team-poker.mp4",
+        "poster": "agile-team-poker.jpg",
+        "repository": "https://github.com/danielmaria/agile-team-poker"
       }
     ],
     "experience_swisscom": {
