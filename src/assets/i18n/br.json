@@ -27,6 +27,19 @@
     },
     "projects": [
       {
+        "name": "Purezza Sorvetão",
+        "description": "Site e pedidos online de uma sorveteria artesanal de sorvetes proteicos do Rio Grande do Sul. O cliente escolhe a região, vê os sabores, consulta a tabela nutricional e monta um pedido que segue pelo WhatsApp.",
+        "technologies": [
+          "React",
+          "Google Sheets",
+          "WhatsApp",
+          "Firebase Hosting"
+        ],
+        "media": "purezza.mp4",
+        "poster": "purezza.jpg",
+        "url": "https://purezzasorvetao.web.app/"
+      },
+      {
         "draft": true,
         "name": "[Nome do projeto]",
         "description": "[O que ele faz e quem usa, em uma ou duas frases.]",

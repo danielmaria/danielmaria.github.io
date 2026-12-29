@@ -27,6 +27,19 @@
     },
     "projects": [
       {
+        "name": "Purezza Sorvetão",
+        "description": "Website and online ordering for an artisanal protein ice cream maker in southern Brazil. Customers pick their region, browse the flavours, check the nutrition facts and build an order that goes out by WhatsApp.",
+        "technologies": [
+          "React",
+          "Google Sheets",
+          "WhatsApp",
+          "Firebase Hosting"
+        ],
+        "media": "purezza.mp4",
+        "poster": "purezza.jpg",
+        "url": "https://purezzasorvetao.web.app/"
+      },
+      {
         "draft": true,
         "name": "[Project name]",
         "description": "[What it does and who uses it, in one or two sentences.]",
