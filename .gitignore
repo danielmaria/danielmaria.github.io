@@ -43,3 +43,4 @@ Thumbs.db
 
 # Cypress report
 *.mp4
+!/src/assets/projects/*.mp4
