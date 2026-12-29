@@ -29,6 +29,7 @@
       {
         "name": "Purezza Sorvetão",
         "description": "Website and online ordering for an artisanal protein ice cream maker in southern Brazil. Customers pick their region, browse the flavours, check the nutrition facts and build an order that goes out by WhatsApp.",
+        "since": "Since March 2025",
         "technologies": [
           "React",
           "Google Sheets",

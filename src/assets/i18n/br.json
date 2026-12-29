@@ -29,6 +29,7 @@
       {
         "name": "Purezza Sorvetão",
         "description": "Site e pedidos online de uma sorveteria artesanal de sorvetes proteicos do Rio Grande do Sul. O cliente escolhe a região, vê os sabores, consulta a tabela nutricional e monta um pedido que segue pelo WhatsApp.",
+        "since": "Desde março de 2025",
         "technologies": [
           "React",
           "Google Sheets",
