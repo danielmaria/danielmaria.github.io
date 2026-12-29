@@ -1,3 +1,8 @@
+:host {
+  display: block;
+  background: var(--pale);
+}
+
 section {
   padding-top: 72px;
   padding-bottom: 56px;
@@ -41,8 +46,8 @@ input {
 }
 
 input:focus-visible {
-  border-color: var(--blue);
-  outline-color: var(--blue);
+  border-color: var(--link);
+  outline-color: var(--link);
 }
 
 ul {
@@ -57,7 +62,7 @@ ul {
   gap: 16px;
   min-height: 60px;
   padding: 8px 0;
-  border-top: 1px solid #c9d5ea;
+  border-top: 1px solid #a9c0ec;
   transition: padding 0.25s;
 }
 
