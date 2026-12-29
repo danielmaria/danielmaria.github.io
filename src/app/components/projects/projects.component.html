@@ -13,10 +13,11 @@
           <div class="chips">
             <span *ngFor="let technology of project.technologies" class="chip">{{ technology }}</span>
           </div>
-          <p class="links">
+          <p *ngIf="project.url || project.repository" class="links">
             <a *ngIf="project.url" [href]="project.url">{{ "ui.open_project" | translate }}</a>
             <a *ngIf="project.repository" [href]="project.repository">{{ "ui.source_code" | translate }}</a>
           </p>
+          <p *ngIf="project.credit" class="credit"><a [href]="project.credit.url">{{ project.credit.text }}</a></p>
         </div>
       </article>
     </div>

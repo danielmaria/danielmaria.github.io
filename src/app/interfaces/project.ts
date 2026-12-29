@@ -9,6 +9,8 @@ export interface Project {
   poster?: string;
   url?: string;
   repository?: string;
+  /** Attribution for third-party material seen in the recording. */
+  credit?: { text: string; url: string };
   /** Drafts show on the dev server only, never in a production build. */
   draft?: boolean;
 }

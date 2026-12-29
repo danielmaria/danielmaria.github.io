@@ -40,30 +40,37 @@
         "url": "https://purezzasorvetao.web.app/"
       },
       {
-        "draft": true,
-        "name": "[Nome do projeto]",
-        "description": "[O que ele faz e quem usa, em uma ou duas frases.]",
-        "since": "[Com suporte desde]",
+        "name": "Your Virtual Trainer",
+        "description": "O Your Virtual Trainer é um aplicativo web pensado para o celular, em que personal trainers montam treinos e fazem avaliações dos seus alunos. Os alunos seguem o plano, registram cada treino e acompanham sua evolução, em português ou inglês.",
+        "since": "Desde outubro de 2025",
         "technologies": [
-          "[Tecnologia]"
+          "React 19",
+          "Vite",
+          "PWA",
+          "Firebase",
+          "Playwright"
         ],
-        "media": "",
-        "poster": "",
-        "url": "",
-        "repository": ""
+        "media": "your-virtual-trainer.mp4",
+        "poster": "your-virtual-trainer.jpg",
+        "credit": {
+          "text": "Imagens dos exercícios © Gym visual",
+          "url": "https://gymvisual.com/"
+        }
       },
       {
-        "draft": true,
-        "name": "[Nome do projeto]",
-        "description": "[O que ele faz e quem usa, em uma ou duas frases.]",
-        "since": "[Com suporte desde]",
+        "name": "Farol da Bruxa",
+        "description": "Farol da Bruxa é o site e a área do cliente de um serviço de tarot terapêutico, onde as leituras ficam registradas com cartas, anotações e uma linha do tempo de possíveis acontecimentos e conselhos. A taróloga cria cada sessão, e os consulentes entram com o Google para rever as leituras, reagir à linha do tempo e escrever no diário.",
+        "since": "Desde julho de 2026",
         "technologies": [
-          "[Tecnologia]"
+          "Astro 5",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS 4",
+          "Firebase"
         ],
-        "media": "",
-        "poster": "",
-        "url": "",
-        "repository": ""
+        "media": "farol-da-bruxa.mp4",
+        "poster": "farol-da-bruxa.jpg",
+        "url": "https://faroldabruxa.web.app"
       }
     ],
     "experience_swisscom": {

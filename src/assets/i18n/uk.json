@@ -40,30 +40,37 @@
         "url": "https://purezzasorvetao.web.app/"
       },
       {
-        "draft": true,
-        "name": "[Project name]",
-        "description": "[What it does and who uses it, in one or two sentences.]",
-        "since": "[Supported since]",
+        "name": "Your Virtual Trainer",
+        "description": "Your Virtual Trainer is a mobile-first web app where fitness coaches build workout plans and run assessments for their clients. Clients follow their plan, log each workout and track their progress, in English or Brazilian Portuguese.",
+        "since": "Since October 2025",
         "technologies": [
-          "[Technology]"
+          "React 19",
+          "Vite",
+          "PWA",
+          "Firebase",
+          "Playwright"
         ],
-        "media": "",
-        "poster": "",
-        "url": "",
-        "repository": ""
+        "media": "your-virtual-trainer.mp4",
+        "poster": "your-virtual-trainer.jpg",
+        "credit": {
+          "text": "Exercise images © Gym visual",
+          "url": "https://gymvisual.com/"
+        }
       },
       {
-        "draft": true,
-        "name": "[Project name]",
-        "description": "[What it does and who uses it, in one or two sentences.]",
-        "since": "[Supported since]",
+        "name": "Farol da Bruxa",
+        "description": "Farol da Bruxa is the website and private client area of a therapeutic tarot service, where readings are recorded as cards, notes and a timeline of possible events and advice. The reader creates each session, and clients sign in with Google to revisit their readings, react to the timeline and keep a journal.",
+        "since": "Since July 2026",
         "technologies": [
-          "[Technology]"
+          "Astro 5",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS 4",
+          "Firebase"
         ],
-        "media": "",
-        "poster": "",
-        "url": "",
-        "repository": ""
+        "media": "farol-da-bruxa.mp4",
+        "poster": "farol-da-bruxa.jpg",
+        "url": "https://faroldabruxa.web.app"
       }
     ],
     "experience_swisscom": {
