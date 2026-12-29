@@ -1,26 +1,65 @@
-.main-responsabilities, .major-achievements {
-    padding: .5em;
-    text-align: justify;
-}
-
-.experience-date {
-    margin-bottom: 0px;
-}
-
 .experience-element {
-    padding: 1em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 56px;
+  padding: 40px 0 48px;
+  border-top: 2px solid var(--ink);
 }
 
-.experience-project {
-    padding: .5em
+.company {
+  flex: 1 1 220px;
+  min-width: 0;
 }
 
-@media screen and (max-width: 991px) {
-    .experience-info {
-        text-align: center;
-    }
+.logo {
+  width: 112px;
+  height: 112px;
+  border-radius: 20px;
+  object-fit: contain;
 }
 
-.bg-image {
-    mix-blend-mode: darken;
+h3 {
+  margin: 16px 0 4px;
+  font-size: 30px;
+}
+
+.company p {
+  margin: 0;
+}
+
+.projects {
+  display: flex;
+  flex: 3 1 460px;
+  flex-direction: column;
+  gap: 40px;
+  min-width: 0;
+}
+
+h4 {
+  margin: 0 0 16px;
+  font-size: 22px;
+}
+
+.main-responsabilities {
+  max-width: 68ch;
+  margin-top: 16px;
+}
+
+.main-responsabilities p {
+  margin: 0 0 12px;
+}
+
+.more {
+  animation: open 0.45s ease-out;
+}
+
+@keyframes open {
+  from { opacity: 0; transform: translateY(24px); }
+}
+
+@media (min-width: 820px) {
+  .company-info {
+    position: sticky;
+    top: 32px;
+  }
 }

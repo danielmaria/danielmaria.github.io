@@ -1,0 +1,39 @@
+<div class="phone">
+  <div class="screen">
+    <ng-container *ngIf="media; else empty">
+      <ng-container *ngIf="isVideo; else image">
+        <video
+          #video
+          [src]="'assets/projects/' + media"
+          [poster]="poster ? 'assets/projects/' + poster : ''"
+          [muted]="true"
+          [attr.aria-label]="name"
+          loop
+          playsinline
+          preload="metadata"
+          (play)="playing = true"
+          (pause)="playing = false"
+        ></video>
+        <button
+          type="button"
+          class="control"
+          [attr.aria-label]="(playing ? 'ui.pause' : 'ui.play') | translate"
+          (click)="toggle(video)"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path [attr.d]="playing ? 'M6 4h4v16H6zM14 4h4v16h-4z' : 'M7 4l13 8-13 8z'" />
+          </svg>
+        </button>
+      </ng-container>
+      <ng-template #image>
+        <img [src]="'assets/projects/' + media" [alt]="name" loading="lazy" />
+      </ng-template>
+    </ng-container>
+    <ng-template #empty>
+      <div class="empty">
+        <span class="ring"></span>
+        <p>{{ "ui.no_media" | translate }}</p>
+      </div>
+    </ng-template>
+  </div>
+</div>

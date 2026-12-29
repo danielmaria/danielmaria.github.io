@@ -1,7 +1,99 @@
-h3, .main-responsabilities {
-    font-weight: 200 !important;
+:root {
+  --blue: #4b8bfa;
+  --ink: #10213f;
+  --pale: #dce8ff;
+  --link: #1f5fd6;
+  --gold: #ffc93c;
 }
 
-.font-weight-light {
-    font-weight: 200 !important;
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 400 17px/1.6 Inter, system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--link);
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 max(4vw, 16px);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: var(--pale);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 4px 11px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pop, .chip {
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.pop:hover {
+  transform: scale(1.12);
+}
+
+.chip:hover {
+  transform: translateY(-4px) rotate(-3deg);
+}
+
+.pill {
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+}
+
+.text-button {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

@@ -3,6 +3,56 @@
     "firstDegree":"Sistema de informação - PUCRS (concluído 2020)",
     "secondDegree":"Bacharelado em Educação Física e Ciências do Desporto - PUCRS (concluído 2015)",
     "posDegree": "Software Architecture - FIAP (Pós graduação, concluído 2023)",
+    "ui": {
+      "role": "Desenvolvedor full-stack",
+      "work": "Experiência",
+      "projects": "Projetos",
+      "certificates": "Certificados",
+      "read_more": "Ler mais",
+      "read_less": "Ler menos",
+      "projects_title": "Projetos que criei e ainda mantenho",
+      "projects_lead": "Coisas que eu mesmo fiz e mantenho no ar: correções, atualizações e ajuda para quem usa.",
+      "supported": "Com suporte",
+      "open_project": "Abrir projeto",
+      "source_code": "Código-fonte",
+      "play": "Reproduzir vídeo",
+      "pause": "Pausar vídeo",
+      "no_media": "A gravação entra aqui",
+      "certificates_total": "{{count}} cursos, cerca de {{hours}} horas, de {{from}} a {{to}}.",
+      "find_certificate": "Buscar certificado",
+      "show_all": "Mostrar todos os {{count}}",
+      "show_fewer": "Mostrar menos",
+      "no_pdf": "Sem PDF",
+      "no_match": "Nenhum certificado corresponde à busca."
+    },
+    "projects": [
+      {
+        "draft": true,
+        "name": "[Nome do projeto]",
+        "description": "[O que ele faz e quem usa, em uma ou duas frases.]",
+        "since": "[Com suporte desde]",
+        "technologies": [
+          "[Tecnologia]"
+        ],
+        "media": "",
+        "poster": "",
+        "url": "",
+        "repository": ""
+      },
+      {
+        "draft": true,
+        "name": "[Nome do projeto]",
+        "description": "[O que ele faz e quem usa, em uma ou duas frases.]",
+        "since": "[Com suporte desde]",
+        "technologies": [
+          "[Tecnologia]"
+        ],
+        "media": "",
+        "poster": "",
+        "url": "",
+        "repository": ""
+      }
+    ],
     "experience_swisscom": {
       "date":"Sep 2022 - Today",
       "location":"Swisscom",
@@ -12,7 +62,7 @@
          {
             "title":"Swisscom uCPE:",
             "technologies" : [
-               "Java 11", "Python 3", "Flask", "Clound Fondary", "Jenkins", "Angular 14+", "Newman", "Kafka"
+               "Java 11", "Python 3", "Flask", "Cloud Foundry", "Jenkins", "Angular 14+", "Newman", "Kafka"
             ],
             "description": "Desempenhei um papel crucial na criação de sistemas, dashboards e alarmes com o objetivo de gerenciar e reduzir o tempo de resposta em situações de falha em um projeto voltado para o desenvolvimento de um novo produto de conectividade. O principal objetivo desse produto era virtualizar soluções caras, proporcionando a mesma funcionalidade por um preço muito mais acessível. Para atingir esse objetivo, utilizei um conjunto diversificado de tecnologias, como Java, Python, Cloud Foundry, Jenkins, Angular e Kafka.<br /> No contexto desse projeto, a criação de sistemas envolveu a concepção e implementação de aplicativos e plataformas que permitiam aos usuários acessar e utilizar os recursos de conectividade de maneira eficiente e econômica. Além disso, desenvolvi dashboards personalizados que forneciam uma visão abrangente do desempenho e da disponibilidade do sistema, permitindo uma rápida identificação e resolução de problemas. Também implementei alarmes e mecanismos de monitoramento para alertar a equipe em tempo real sobre quaisquer falhas ou anomalias, garantindo uma resposta rápida e eficaz. <br /> Essa experiência me permitiu adquirir um profundo conhecimento das tecnologias utilizadas, como Java, Python, Cloud Foundry, Jenkins, Angular e Kafka. Além disso, pude aprimorar minhas habilidades na integração de diferentes componentes de software, garantindo uma solução coesa e escalável. Através do uso dessas tecnologias, fui capaz de contribuir para o sucesso do projeto, oferecendo uma solução inovadora e acessível no mercado de conectividade.",
             "shortDescription": "<ul> <li>Desempenhei um papel crucial na criação de <b>sistemas, dashboards e alarmes</b> para gerenciar e reduzir o tempo de resposta em situações de falha.</li> <li>O principal objetivo era desenvolver um novo produto de conectividade que <u>virtualizasse soluções caras</u> por um preço mais acessível.</li> <li>Utilizei uma variedade de tecnologias, como <i>Java, Python, Cloud Foundry, Jenkins, Angular e Kafka</i>.</li> </ul> Destaque: <ul> <li>A criação de sistemas eficientes para otimizar a gestão e a redução do tempo de resposta em casos de falhas.</li> <li>O desenvolvimento de um produto inovador que oferece a mesma funcionalidade por um preço mais acessível.</li> <li>O uso de uma variedade de tecnologias para alcançar os objetivos do projeto.</li> </ul>"

@@ -17,6 +17,8 @@ import { HeaderComponent } from './shared/header/header.component';
 import { FooterComponent } from './shared/footer/footer.component';
 import { HomeComponent } from './pages/home/home.component';
 import { ExperienceComponent } from './components/experience/experience.component';
+import { ProjectsComponent } from './components/projects/projects.component';
+import { PhoneComponent } from './shared/phone/phone.component';
 import { PdfViewerComponent } from './shared/pdf-viewer/pdf-viewer.component';
 
 const icons = {
@@ -32,6 +34,8 @@ const icons = {
     HomeComponent,
     ExperienceComponent,
     PdfViewerComponent,
+    ProjectsComponent,
+    PhoneComponent,
   ],
   imports: [
     BrowserModule,

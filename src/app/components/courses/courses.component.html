@@ -1,46 +1,59 @@
-<section class="d-none d-lg-block">
-  <hr class="aos-init fade" data-aos="fade" data-aos-delay="500" />
-  <h1>{{ qualificationsTitle }}</h1>
-  <div
-    *ngFor="let course of courses; let i = index"
-    [attr.data-aos]="'fade-up'"
-    [attr.data-aos-delay]="i * 1"
-  >
-    <span class="course-title">{{ course.title }}</span> -
-    <span class="course-duration">{{ course.duration | hoursAvg }}h</span>
-    <span class="course company-and-date">
-      ({{ course.company }}, {{ course.date | date : "yyyy" }})
-    </span>
-    <i-bs
-      name="file-pdf"
-      class="file-pdf-icon"
-      width="15"
-      height="15"
-      (click)="open(content)"
-      style="cursor: pointer"
-      *ngIf="course.certification"
-    >
-    </i-bs>
-
-    <ng-template #content let-modal>
-      <div class="modal-header">
-        <h4 class="modal-title" id="modal-basic-title">
-          {{ certificationTitle }}
-        </h4>
-        <button
-          type="button"
-          class="btn-close"
-          aria-label="Close"
-          (click)="modal.dismiss('Cross click')"
-        ></button>
-      </div>
-      <div class="modal-body">
-        <form>
-          <div class="mb-3">
-            <app-pdf-viewer [patch]="course.certification"></app-pdf-viewer>
-          </div>
-        </form>
-      </div>
-    </ng-template>
+<section *ngIf="courses.length" id="certificates" class="wrap">
+  <div class="heading">
+    <div>
+      <h2>{{ "ui.certificates" | translate }}</h2>
+      <p>{{ "ui.certificates_total" | translate : totals }}</p>
+    </div>
+    <label for="find-certificate">
+      {{ "ui.find_certificate" | translate }}
+      <input id="find-certificate" type="search" #find (input)="search(find.value)" />
+    </label>
   </div>
+
+  <ul>
+    <li *ngFor="let course of visible" class="course">
+      <div class="info">
+        <span class="course-title">{{ course.title }}</span>
+        <span class="course-details">
+          {{ course.company }}, {{ course.date | date : "yyyy" }}, {{ course.duration | hoursAvg }} h
+        </span>
+      </div>
+      <button
+        *ngIf="course.certification; else noPdf"
+        type="button"
+        class="file-pdf-icon text-button"
+        [attr.aria-label]="'PDF: ' + course.title"
+        (click)="open(content)"
+      >
+        <i-bs name="file-pdf" width="18" height="18"></i-bs> PDF
+      </button>
+      <ng-template #noPdf><span class="course-details">{{ "ui.no_pdf" | translate }}</span></ng-template>
+
+        <ng-template #content let-modal>
+          <div class="modal-header">
+            <h4 class="modal-title" id="modal-basic-title">
+              {{ certificationTitle }}
+            </h4>
+            <button
+              type="button"
+              class="btn-close"
+              aria-label="Close"
+              (click)="modal.dismiss('Cross click')"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <app-pdf-viewer [patch]="course.certification"></app-pdf-viewer>
+              </div>
+            </form>
+          </div>
+        </ng-template>
+    </li>
+  </ul>
+
+  <p *ngIf="!matches.length">{{ "ui.no_match" | translate }}</p>
+  <button *ngIf="!query" type="button" class="show-all pill" [attr.aria-expanded]="showAll" (click)="toggleAll()">
+    {{ (showAll ? "ui.show_fewer" : "ui.show_all") | translate : totals }}
+  </button>
 </section>

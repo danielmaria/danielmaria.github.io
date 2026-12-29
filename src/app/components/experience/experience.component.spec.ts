@@ -3,6 +3,7 @@ import { DebugElement } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ExperienceComponent } from './experience.component';
+import { TranslateModule } from '@ngx-translate/core';
 import { By } from '@angular/platform-browser';
 
 describe('ExperienceComponent', () => {
@@ -12,6 +13,7 @@ describe('ExperienceComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
+      imports: [TranslateModule.forRoot()],
       declarations: [ExperienceComponent],
     })
       .compileComponents()
@@ -28,6 +30,7 @@ describe('ExperienceComponent', () => {
 
   it('should show experience', () => {
     component.experience = stabExperience;
+    component.ngOnChanges();
     fixture.detectChanges();
 
     const experienceElement = el.query(By.css('.experience-element')),
@@ -43,6 +46,7 @@ describe('ExperienceComponent', () => {
 
   it('should show project', () => {
     component.experience = stabExperience;
+    component.ngOnChanges();
     fixture.detectChanges();
 
     const topicElement = el.query(By.css('.experience-project')),
@@ -50,12 +54,19 @@ describe('ExperienceComponent', () => {
       description = topicElement.queryAll(By.css('.main-responsabilities'));
 
     expect(topicElement).toBeTruthy();
-    expect(title.nativeElement.textContent).toBe(
-      stabExperience.projects![0].title
-    );
-    expect(description.length).toBe(
-      stabExperience.projects![0].description!.length
-    );
+    expect(title.nativeElement.textContent).toBe('Development and maintenance of internal projects');
+    expect(description.length).toBe(1);
+  });
+
+  it('should open the other paragraphs with read more', () => {
+    component.experience = { projects: [{ description: 'one<br />two<br/>three' }] };
+    component.ngOnChanges();
+    fixture.detectChanges();
+    expect(el.queryAll(By.css('.more')).length).toBe(0);
+
+    el.query(By.css('.text-button')).nativeElement.click();
+    fixture.detectChanges();
+    expect(el.queryAll(By.css('.more')).map((p) => p.nativeElement.textContent)).toEqual(['two', 'three']);
   });
 });
 

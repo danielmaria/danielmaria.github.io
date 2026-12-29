@@ -1,174 +1,57 @@
-<div class="row align-items-center header header-content">
-  <div class="d-lg-none p-3">
-    <div class="p-4 text-center">
-      <img
-        class="rounded-circle border border-white img-fluid zoom"
-        src="../assets/img/profile-pic.png"
-      />
+<header class="wrap">
+  <div class="bar">
+    <div class="socials">
+      <a
+        *ngFor="let social of socials"
+        class="social-media-button pop"
+        [href]="social.url"
+        [attr.aria-label]="social.label"
+      >
+        <i-bs [name]="social.icon" width="22" height="22"></i-bs>
+      </a>
     </div>
-    <div class="text-center">
+    <nav>
+      <a href="#work">{{ "ui.work" | translate }}</a>
+      <a *ngIf="hasProjects('projects' | translate)" href="#projects">{{ "ui.projects" | translate }}</a>
+      <a href="#certificates">{{ "ui.certificates" | translate }}</a>
+    </nav>
+    <div class="languages">
       <button
-        class="social-media-button zoom"
-        onclick="location.href='http://www.linkedin.com/in/danielmariadasilva/'"
+        *ngFor="let language of languages"
         type="button"
+        class="language"
+        [class.current]="isCurrent(language.code)"
+        [attr.aria-pressed]="isCurrent(language.code)"
+        [attr.aria-label]="language.name"
+        (click)="switchLanguage(language.code)"
       >
-        <i-bs name="linkedin" width="20" height="20" class="media-icon"></i-bs>
+        {{ language.label }}
       </button>
-      <button
-        class="social-media-button zoom"
-        onclick="location.href='https://github.com/danielmaria/'"
-        type="button"
-      >
-        <i-bs name="github" width="20" height="20" class="media-icon"></i-bs>
-      </button>
-      <button
-        class="social-media-button zoom"
-        onclick="location.href='https://www.instagram.com/dan_maria/'"
-        type="button"
-      >
-        <i-bs name="instagram" width="20" height="20" class="media-icon"></i-bs>
-      </button>
-    </div>
-    <div class="title">
-      <h6>Full-stack developer</h6>
-      <h1>Daniel Maria da Silva</h1>
-      <span id="posDegree">{{
-        ("posDegree" | translate).split("-")[0].trim()
-      }}</span>
-      <span class="small font-weight-light">
-        - {{ ("posDegree" | translate).split("-")[1]?.trim() }}</span
-      >
-      <br />
-      <span id="firstDegree">{{
-        ("firstDegree" | translate).split("-")[0].trim()
-      }}</span>
-      <span class="small font-weight-light">
-        - {{ ("firstDegree" | translate).split("-")[1]?.trim() }}</span
-      >
-      <br />
-      <span id="secondDegree">{{
-        ("secondDegree" | translate).split("-")[0].trim()
-      }}</span>
-      <span class="small font-weight-light">
-        - {{ ("secondDegree" | translate).split("-")[1]?.trim() }}</span
-      >
-    </div>
-    <div class="row m-4">
-      <div *ngFor="let language of translate.getLangs()" class="col-6">
-        <button
-          class="text-center"
-          id="language"
-          on-click="switchLanguage(language)"
-        >
-          <img
-            class="flag-icon mx-1"
-            src="../assets/img/flags/{{ language }}.png"
-          />
-        </button>
-      </div>
     </div>
   </div>
 
-  <div class="d-none d-lg-block mobile-screen">
-    <div class="row align-items-center header">
-      <div class="d-none d-lg-block">
-        <div class="row align-items-center">
-          <div class="row p-5">
-            <div class="col col-lg-6">
-              <div class="nav">
-                <div class="d-flex">
-                  <button
-                    class="social-media-button zoom"
-                    onclick="location.href='http://www.linkedin.com/in/danielmariadasilva/'"
-                    type="button"
-                  >
-                    <i-bs
-                      name="linkedin"
-                      width="20"
-                      height="20"
-                      class="media-icon"
-                    ></i-bs>
-                  </button>
-                  <button
-                    class="social-media-button zoom"
-                    onclick="location.href='https://github.com/danielmaria/'"
-                    type="button"
-                  >
-                    <i-bs
-                      name="github"
-                      width="20"
-                      height="20"
-                      class="media-icon"
-                    ></i-bs>
-                  </button>
-                  <button
-                    class="social-media-button zoom"
-                    onclick="location.href='https://www.instagram.com/dan_maria/'"
-                    type="button"
-                  >
-                    <i-bs
-                      name="instagram"
-                      width="20"
-                      height="20"
-                      class="media-icon"
-                    ></i-bs>
-                  </button>
-                </div>
-              </div>
-            </div>
-            <div class="col col-lg-6">
-              <div class="nav justify-content-end">
-                <div class="d-flex">
-                  <div *ngFor="let language of translate.getLangs()">
-                    <button
-                      class="dropdown-item"
-                      id="language"
-                      on-click="switchLanguage(language)"
-                    >
-                      <img
-                        class="flag-icon mx-1 zoom"
-                        src="../assets/img/flags/{{ language }}.png"
-                      />
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="row align-items-center header-content">
-            <div class="col-5 center">
-              <img
-                class="rounded-circle perfil-photo border border-white img-fluid zoom"
-                src="../assets/img/profile-pic.png"
-              />
-            </div>
-            <div class="col-7 title">
-              <h6>Full-stack developer</h6>
-              <h1>Daniel Maria da Silva</h1>
-              <span id="posDegree">{{
-                ("posDegree" | translate).split("-")[0].trim()
-              }}</span>
-              <span class="small font-weight-light">
-                - {{ ("posDegree" | translate).split("-")[1]?.trim() }}</span
-              >
-              <br />
-              <span id="firstDegree">{{
-                ("firstDegree" | translate).split("-")[0].trim()
-              }}</span>
-              <span class="small font-weight-light">
-                - {{ ("firstDegree" | translate).split("-")[1]?.trim() }}</span
-              >
-              <br />
-              <span id="secondDegree">{{
-                ("secondDegree" | translate).split("-")[0].trim()
-              }}</span>
-              <span class="small font-weight-light">
-                - {{ ("secondDegree" | translate).split("-")[1]?.trim() }}</span
-              >
-            </div>
+  <div class="hero">
+    <div class="portrait">
+      <span class="pulse"></span>
+      <span class="pulse late"></span>
+      <span class="track"></span>
+      <span class="halo"></span>
+      <img class="perfil-photo" src="assets/img/profile-pic.png" alt="Daniel Maria da Silva" />
+      <div class="orbit">
+        <div *ngFor="let tech of orbit; let odd = odd" class="arm" [style.transform]="'rotate(' + tech.angle + 'deg)'">
+          <div class="seat" [style.transform]="'translate(-50%, -50%) rotate(' + -tech.angle + 'deg)'">
+            <span class="moon" [class.light]="odd">{{ tech.name }}</span>
           </div>
         </div>
       </div>
     </div>
+    <div class="intro">
+      <p class="role">{{ "ui.role" | translate }}</p>
+      <h1>Daniel Maria da Silva</h1>
+      <p *ngFor="let degree of degrees" class="degree" [id]="degree">
+        <strong>{{ (degree | translate).split("-")[0].trim() }}</strong>
+        <span>{{ (degree | translate).split("-")[1]?.trim() }}</span>
+      </p>
+    </div>
   </div>
-</div>
+</header>

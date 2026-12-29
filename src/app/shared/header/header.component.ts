@@ -1,5 +1,7 @@
+import { Component } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
-import { Component, OnInit } from '@angular/core';
+import { environment } from './../../../environments/environment';
+import { publishedProjects } from './../../interfaces/project';
 
 @Component({
   selector: 'app-header',
@@ -7,9 +9,35 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./header.component.css'],
 })
 export class HeaderComponent {
+  readonly socials = [
+    { icon: 'linkedin' as const, label: 'LinkedIn', url: 'http://www.linkedin.com/in/danielmariadasilva/' },
+    { icon: 'github' as const, label: 'GitHub', url: 'https://github.com/danielmaria/' },
+    { icon: 'instagram' as const, label: 'Instagram', url: 'https://www.instagram.com/dan_maria/' },
+  ];
+
+  readonly languages = [
+    { code: 'uk', label: 'EN', name: 'English', html: 'en' },
+    { code: 'br', label: 'PT', name: 'Português', html: 'pt-BR' },
+  ];
+
+  readonly degrees = ['posDegree', 'firstDegree', 'secondDegree'];
+
+  readonly orbit = ['Java', 'Spring', 'Kafka', 'Angular', 'AWS', 'MongoDB', 'Quarkus', 'Python'].map(
+    (name, i, all) => ({ name, angle: (i * 360) / all.length })
+  );
+
   constructor(public translate: TranslateService) {}
 
-  switchLanguage(lang: string) {
-    this.translate.use(lang);
+  hasProjects(projects: unknown): boolean {
+    return publishedProjects(projects, !environment.production).length > 0;
+  }
+
+  isCurrent(code: string): boolean {
+    return (this.translate.currentLang || this.translate.defaultLang) === code;
+  }
+
+  switchLanguage(code: string) {
+    this.translate.use(code);
+    document.documentElement.lang = this.languages.find((l) => l.code === code)?.html ?? 'en';
   }
 }

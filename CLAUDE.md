@@ -24,9 +24,7 @@ npm run cypress:run -- --spec cypress/e2e/header.cy.ts     # single e2e spec (ne
 
 There is no linter configured.
 
-**Unit tests are currently broken:** `npm test` executes 0 specs and fails with `__webpack_require__(...).context is not a function`, because `src/test.ts` still uses the `require.context` discovery that newer Angular CLI versions dropped. Removing that block (and its `declare const require`) lets specs run and makes `--include` work, but exposes 3 failing specs (`CoursesComponent` ×2, `ExperienceComponent should show project`), so a failure there is not necessarily caused by your change.
-
-The production build warns about the 500 kB initial bundle budget but fails at 1 MB; it is already at about 947 kB, so be careful when adding dependencies.
+The production build warns about the 500 kB initial bundle budget but fails at 1 MB; it is already at about 960 kB, so be careful when adding dependencies.
 
 ## Deployment
 
@@ -36,15 +34,16 @@ A push to `master` triggers `.github/workflows/build-deploy.yml`, which builds a
 
 Single-page Angular 17 résumé site: NgModule-based (everything is declared in `src/app/app.module.ts`), with no router and no backend.
 
-**The content lives in the translation files, not in the components.** `src/assets/i18n/uk.json` (English, default) and `br.json` (Portuguese) hold plain strings and also whole objects and arrays. `HomeComponent`'s template passes them through the `translate` pipe straight into component inputs, e.g. `[experience]="'experience_swisscom' | translate"` and `[courses]="'courses' | translate"`. The shapes are in `src/app/interfaces/`. Consequently:
+**The content lives in the translation files, not in the components.** `src/assets/i18n/uk.json` (English, default) and `br.json` (Portuguese) hold plain strings and also whole objects and arrays. `HomeComponent`'s template passes them through the `translate` pipe straight into component inputs, e.g. `[courses]="'courses' | translate"`; until the file loads, those inputs are not arrays. Interface labels are under `ui`. The shapes are in `src/app/interfaces/`. Consequently:
 
 - Make every content change in both JSON files, keeping their keys in sync.
-- A new job needs an `experience_*` object in both files, a logo in `src/assets/img/company/`, and an `<app-experience>` in `home.component.html`.
-- Project `description` (large screens) and `shortDescription` (small screens) are HTML rendered with `innerHTML`; fill in both.
+- A new job needs an `experience_*` object in both files, a logo in `src/assets/img/company/`, and its key in `HomeComponent.experiences`.
+- Project `description` (large screens) and `shortDescription` (small screens) are HTML rendered with `innerHTML`; fill in both. `description` is split on `<br>`: the first paragraph always shows, the rest open with "Read more".
+- Own projects are the `projects` array (`src/app/interfaces/project.ts`). `media` is a file in `src/assets/projects/`: `.mp4`/`.webm` autoplays muted in the phone frame (`app-phone`) while on screen, `.gif`/`.webp` shows as an image. Entries with `"draft": true` show on the dev server only; with nothing but drafts, a production build leaves out the section and its menu link.
 - Courses: `date` is `MM/DD/YYYY` and is sorted newest first by `CoursesComponent`; `duration` is in minutes, shown as hours by the `hoursAvg` pipe; `certification` is the PDF's name in `src/assets/courses/` without `.pdf`.
 - The `*Degree` strings are split on `-` by the header, which shows only the first two parts, so use exactly one hyphen.
-- Language codes (`uk`, `br`) double as JSON file names and flag image names in `src/assets/img/flags/`.
+- Language codes (`uk`, `br`) are the JSON file names; the header maps them to EN/PT.
 
-**Layouts are duplicated by breakpoint.** The header template has separate mobile (`d-lg-none`) and desktop (`d-none d-lg-block`) markup, so changes usually go in both. Cypress counts elements across both copies (e.g. 6 social buttons). The courses section is hidden below `lg`.
+**Styling.** Colours, chips, buttons and the `.wrap` container are global in `src/styles.css`; the rest is per component, where the build fails above 4 kB of CSS per component. Scroll reveals are `data-aos` attributes, initialised once in `HomeComponent`. All motion must stop under `prefers-reduced-motion`.
 
 Icons from `ngx-bootstrap-icons` must be added to the `icons` object in `app.module.ts` before `<i-bs name="...">` can render them.

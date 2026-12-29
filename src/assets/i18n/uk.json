@@ -3,6 +3,56 @@
     "firstDegree": "Information Systems - PUCRS (finished 2020)",
     "secondDegree": "Physical Education - PUCRS (finished 2015)",
     "posDegree": "Software Architecture - FIAP (Postgraduate, finished 2023)",
+    "ui": {
+      "role": "Full-stack developer",
+      "work": "Work",
+      "projects": "Projects",
+      "certificates": "Certificates",
+      "read_more": "Read more",
+      "read_less": "Read less",
+      "projects_title": "Projects I build and still support",
+      "projects_lead": "Things I made myself and keep running: fixes, updates and help for the people who use them.",
+      "supported": "Supported",
+      "open_project": "Open project",
+      "source_code": "Source code",
+      "play": "Play video",
+      "pause": "Pause video",
+      "no_media": "Recording goes here",
+      "certificates_total": "{{count}} courses, about {{hours}} hours, from {{from}} to {{to}}.",
+      "find_certificate": "Find a certificate",
+      "show_all": "Show all {{count}}",
+      "show_fewer": "Show fewer",
+      "no_pdf": "No PDF",
+      "no_match": "No certificate matches that search."
+    },
+    "projects": [
+      {
+        "draft": true,
+        "name": "[Project name]",
+        "description": "[What it does and who uses it, in one or two sentences.]",
+        "since": "[Supported since]",
+        "technologies": [
+          "[Technology]"
+        ],
+        "media": "",
+        "poster": "",
+        "url": "",
+        "repository": ""
+      },
+      {
+        "draft": true,
+        "name": "[Project name]",
+        "description": "[What it does and who uses it, in one or two sentences.]",
+        "since": "[Supported since]",
+        "technologies": [
+          "[Technology]"
+        ],
+        "media": "",
+        "poster": "",
+        "url": "",
+        "repository": ""
+      }
+    ],
     "experience_swisscom": {
       "date":"Sep 2022 - Today",
       "location":"Swisscom",
@@ -12,7 +62,7 @@
          {
             "title":"Swisscom uCPE:",
             "technologies" : [
-               "Java 11", "Python 3", "Flask", "Clound Fondary", "Jenkins", "Angular 14+", "Newman", "Kafka"
+               "Java 11", "Python 3", "Flask", "Cloud Foundry", "Jenkins", "Angular 14+", "Newman", "Kafka"
             ],
             "description": "I was responsible for creating systems, dashboards, and alarms to manage and reduce response time in the event of failures in a project aimed at developing a new connectivity product. This product aimed to virtualize expensive solutions, providing the same functionality at a much more affordable price. To accomplish this work, I utilized technologies such as Java, Python, Cloud Foundry, Jenkins, Angular, and Kafka. <br /> Within the context of this project, system creation involved designing and implementing applications and platforms that allowed users to access and utilize connectivity resources efficiently and cost-effectively. Additionally, I developed custom dashboards that provided a comprehensive view of system performance and availability, enabling quick identification and resolution of issues. I also implemented alarms and monitoring mechanisms to alert the team in real-time of any failures or anomalies, ensuring a prompt and effective response. <br /> This experience allowed me to gain deep knowledge of the utilized technologies, such as Java, Python, Cloud Foundry, Jenkins, Angular, and Kafka. Furthermore, I honed my skills in integrating different software components, ensuring a cohesive and scalable solution. Through the use of these technologies, I was able to contribute to the success of the project by offering an innovative and affordable solution in the connectivity market.",
             "shortDescription": "<ul> <li>Creating <b>systems, dashboards, and alarms</b> to manage and reduce response time in case of failures.</li> </ul> Goals: <ul> <li>Developing a new connectivity product that <u>virtualized expensive solutions</u> at a more affordable price.</li> </ul> Technologies used: <ul> <li><i>Java, Python, Cloud Foundry, Jenkins, Angular, and Kafka</i>.</li> </ul> Achievements: <ul> <li>Gaining in-depth knowledge of these technologies.</li> <li>Contributing to the success of the project by offering an innovative and affordable solution in the connectivity market.</li> </ul>" 

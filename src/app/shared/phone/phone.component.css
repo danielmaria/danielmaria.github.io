@@ -1,0 +1,71 @@
+.phone {
+  box-sizing: border-box;
+  width: 210px;
+  padding: 8px;
+  border-radius: 36px;
+  background: #0a1428;
+  box-shadow: inset 0 0 0 2px #5b6f94, 14px 18px 0 #2f6bd8;
+  transform: rotate(-4deg);
+  transition: transform 0.5s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.phone:hover {
+  transform: rotate(0) translateY(-8px);
+}
+
+.screen {
+  position: relative;
+  aspect-ratio: 9 / 19.5;
+  overflow: hidden;
+  border-radius: 28px;
+  background: var(--ink);
+}
+
+video, img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.control {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(10, 20, 40, 0.75);
+  color: #fff;
+}
+
+.empty {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 20px;
+  height: 100%;
+  padding: 16px;
+  color: #cfdefb;
+  font-size: 15px;
+  text-align: center;
+}
+
+.empty p {
+  margin: 0;
+}
+
+.ring {
+  width: 64px;
+  height: 64px;
+  border: 12px solid var(--blue);
+  border-radius: 50%;
+  animation: breathe 2.4s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  50% { transform: scale(1.25); border-width: 6px; }
+}

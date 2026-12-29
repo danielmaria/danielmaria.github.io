@@ -1,0 +1,82 @@
+section {
+  padding-top: 72px;
+  padding-bottom: 56px;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.heading p {
+  margin: 0;
+}
+
+label {
+  flex: 1 1 260px;
+  max-width: 420px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  margin-top: 6px;
+  padding: 0 14px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+ul {
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.course {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 60px;
+  padding: 8px 0;
+  border-top: 1px solid #c9d5ea;
+  transition: padding 0.25s;
+}
+
+.course:hover {
+  padding-left: 12px;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.course-title {
+  display: block;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.course-details {
+  color: #4a5a78;
+  font-size: 14px;
+}
+
+.file-pdf-icon {
+  flex: none;
+  text-decoration: none;
+}

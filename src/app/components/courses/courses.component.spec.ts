@@ -2,7 +2,8 @@ import { HoursAvgPipe } from './../../shared/pipe/hours-avg/hours-avg.pipe';
 import { By } from '@angular/platform-browser';
 import { Course } from './../../interfaces/course';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { DebugElement } from '@angular/core';
+import { DebugElement, NO_ERRORS_SCHEMA } from '@angular/core';
+import { TranslateModule } from '@ngx-translate/core';
 
 import { CoursesComponent } from './courses.component';
 
@@ -12,7 +13,9 @@ describe('CoursesComponent', () => {
   let el: DebugElement;
 
   beforeEach(async () => {
-    TestBed.configureTestingModule({
+    await TestBed.configureTestingModule({
+      imports: [TranslateModule.forRoot()],
+      schemas: [NO_ERRORS_SCHEMA],
       declarations: [
         CoursesComponent,
         HoursAvgPipe
@@ -29,9 +32,10 @@ describe('CoursesComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should sort asc by date', () => {
+  it('should sort newest first', () => {
 
-    component.courses = courses;
+    component.courses = [...courses].reverse();
+    component.ngOnChanges();
     fixture.detectChanges();
     const coursesElements = el.queryAll(By.css(".course-title"));
 
@@ -41,6 +45,21 @@ describe('CoursesComponent', () => {
     expect(coursesElements[2].nativeElement.textContent).toBe("2")
     expect(coursesElements[3].nativeElement.textContent).toBe("1")
   })
+
+  it('should preview four courses until all are asked for', () => {
+    component.courses = [...courses, ...courses];
+    component.ngOnChanges();
+    expect(component.visible.length).toBe(4);
+    component.toggleAll();
+    expect(component.visible.length).toBe(8);
+  });
+
+  it('should search title and company across every course', () => {
+    component.courses = [...courses, ...courses];
+    component.ngOnChanges();
+    component.search(' COMPANY1 ');
+    expect(component.visible.map((course) => course.title)).toEqual(['1', '1']);
+  });
 
 });
 
