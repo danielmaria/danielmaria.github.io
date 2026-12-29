@@ -1,8 +1,8 @@
 {
-    "apresentation": "Trabalho profissionalmente com software desde 2016, nos setores financeiro, acadêmico, bancário, de turismo e de telecomunicações. No dia a dia trabalho principalmente com backend Java, usando Spring Boot e Micronaut, e com os pipelines de CI/CD que fazem as entregas. A IA faz parte da minha forma de trabalhar: uso o Claude para explorar código, planejar, escrever e testar, com contexto claro, passos pequenos e testes automatizados. Reviso cada mudança e continuo responsável pelo resultado.",
+    "apresentation": "Trabalho profissionalmente com software desde 2016, nos setores financeiro, acadêmico, bancário, de turismo e de telecomunicações. No dia a dia trabalho principalmente com backend Java, usando Spring Boot e Micronaut, e com os pipelines de CI/CD que fazem as entregas. A IA faz parte da minha forma de trabalhar: uso o GitHub Copilot todos os dias na empresa e o Claude em projetos pessoais e em outros trabalhos profissionais. Com eles, exploro código, planejo, escrevo e testo, com contexto claro, passos pequenos e testes automatizados. Reviso cada mudança e continuo responsável pelo resultado.",
     "firstDegree":"Sistema de informação - PUCRS (concluído 2020)",
     "secondDegree":"Bacharelado em Educação Física e Ciências do Desporto - PUCRS (concluído 2015)",
-    "posDegree": "Software Architecture - FIAP (Pós graduação, concluído 2023)",
+    "posDegree": "Software Architecture - FIAP (Pós graduação, concluído 2024)",
     "ui": {
       "role": "Desenvolvedor full-stack",
       "work": "Experiência",
@@ -52,7 +52,7 @@
           "Playwright"
         ],
         "media": "your-virtual-trainer.mp4",
-        "speed": 0.6,
+        "speed": 0.4,
         "poster": "your-virtual-trainer.jpg",
         "credit": {
           "text": "Imagens dos exercícios © Gym visual",
@@ -82,7 +82,7 @@
       "img": "swisscom.png",
       "projects": [
         {
-          "title": "DevOps Engineer, Nível 3 (2024 - Hoje)",
+          "title": "DevOps Engineer, Nível 3 (Set. 2024 - Hoje)",
           "technologies": [
             "Java 17+",
             "Spring Boot",
@@ -92,13 +92,13 @@
             "Flyway",
             "GitLab CI/CD",
             "Cloud Infrastructure",
-            "Claude AI"
+            "GitHub Copilot"
           ],
-          "description": "Sou responsável técnico por um ecossistema complexo com <b>mais de 25 sistemas backend</b>, feitos principalmente com Java 17, Spring Boot e Micronaut. Uso <b>IA como ferramenta diária de engenharia</b>: o Claude me ajuda a entender código legado, planejar refatorações, escrever testes e documentação e revisar mudanças. Sigo boas práticas: contexto claro, passos pequenos, testes automatizados, nenhum dado confidencial nos prompts e a minha própria revisão de tudo antes do merge. <br /> Modernizo sistemas legados migrando scripts e processos de máquinas virtuais para um <b>ambiente cloud-native</b> e levo, aos poucos, regras de negócio de PL/SQL para serviços Java, o que facilita escalar e manter. Também crio ferramentas internas e dashboards que apoiam o fechamento financeiro mensal, o acompanhamento de projetos e a documentação de terceiros. <br /> Principais conquistas: padronizei e consolidei os <b>pipelines de CI/CD</b> de vários sistemas, reduzindo bastante a complexidade operacional. Também projetei e implementei uma <b>estratégia de versionamento e deploy de banco de dados com Flyway</b>, totalmente integrada a esses pipelines, com mais rastreabilidade, consistência e segurança nas entregas.",
-          "shortDescription": "<ul> <li>Responsável técnico por <b>mais de 25 sistemas backend</b> em Java 17, Spring Boot e Micronaut.</li> <li><b>IA como ferramenta diária de engenharia</b>: Claude para código legado, refatoração, testes e revisões, com passos pequenos, testes automatizados, nenhum dado confidencial nos prompts e a minha revisão de cada mudança.</li> <li>Migração de processos em máquinas virtuais para um <b>ambiente cloud-native</b>.</li> <li>Migração de regras de negócio de PL/SQL para serviços Java.</li> <li>Ferramentas internas e dashboards para o fechamento financeiro mensal.</li> </ul> Conquistas: <ul> <li><b>Pipelines de CI/CD</b> padronizados em vários sistemas.</li> <li><b>Versionamento de banco de dados com Flyway</b>, integrado aos pipelines.</li> </ul>"
+          "description": "Sou responsável técnico por um ecossistema complexo com <b>mais de 25 sistemas backend</b>, feitos principalmente com Java 17, Spring Boot e Micronaut. Uso <b>IA como ferramenta diária de engenharia</b>: o GitHub Copilot me ajuda a entender código legado, planejar refatorações, escrever testes e documentação e revisar mudanças. Sigo boas práticas: contexto claro, passos pequenos, testes automatizados, nenhum dado confidencial nos prompts e a minha própria revisão de tudo antes do merge. <br /> Modernizo sistemas legados migrando scripts e processos de máquinas virtuais para um <b>ambiente cloud-native</b> e levo, aos poucos, regras de negócio de PL/SQL para serviços Java, o que facilita escalar e manter. Também crio ferramentas internas e dashboards que apoiam o fechamento financeiro mensal, o acompanhamento de projetos e a documentação de terceiros. <br /> Principais conquistas: padronizei e consolidei os <b>pipelines de CI/CD</b> de vários sistemas, reduzindo bastante a complexidade operacional. Também projetei e implementei uma <b>estratégia de versionamento e deploy de banco de dados com Flyway</b>, totalmente integrada a esses pipelines, com mais rastreabilidade, consistência e segurança nas entregas.",
+          "shortDescription": "<ul> <li>Responsável técnico por <b>mais de 25 sistemas backend</b> em Java 17, Spring Boot e Micronaut.</li> <li><b>IA como ferramenta diária de engenharia</b>: GitHub Copilot para código legado, refatoração, testes e revisões, com passos pequenos, testes automatizados, nenhum dado confidencial nos prompts e a minha revisão de cada mudança.</li> <li>Migração de processos em máquinas virtuais para um <b>ambiente cloud-native</b>.</li> <li>Migração de regras de negócio de PL/SQL para serviços Java.</li> <li>Ferramentas internas e dashboards para o fechamento financeiro mensal.</li> </ul> Conquistas: <ul> <li><b>Pipelines de CI/CD</b> padronizados em vários sistemas.</li> <li><b>Versionamento de banco de dados com Flyway</b>, integrado aos pipelines.</li> </ul>"
         },
         {
-          "title": "DevOps Engineer, Nível 2 (Set. 2022 - 2024)",
+          "title": "DevOps Engineer, Nível 2 (Set. 2022 - Set. 2024)",
           "technologies": [
             "Java 17",
             "Spring Boot",

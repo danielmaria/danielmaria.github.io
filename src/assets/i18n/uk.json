@@ -1,8 +1,8 @@
 {
-    "apresentation": "I have been working professionally with software since 2016, in the financial, academic, banking, tourism and telecom sectors. Day to day I work mainly on Java backends with Spring Boot and Micronaut, and on the CI/CD pipelines that deliver them. AI is part of how I work: I use Claude to explore code, plan, write and test, with clear context, small steps and automated tests. I review every change myself, and I stay responsible for the result.",
+    "apresentation": "I have been working professionally with software since 2016, in the financial, academic, banking, tourism and telecom sectors. Day to day I work mainly on Java backends with Spring Boot and Micronaut, and on the CI/CD pipelines that deliver them. AI is part of how I work: I use GitHub Copilot every day at work, and Claude for my personal projects and other professional work. I use them to explore code, plan, write and test, with clear context, small steps and automated tests. I review every change myself, and I stay responsible for the result.",
     "firstDegree": "Information Systems - PUCRS (finished 2020)",
     "secondDegree": "Physical Education - PUCRS (finished 2015)",
-    "posDegree": "Software Architecture - FIAP (Postgraduate, finished 2023)",
+    "posDegree": "Software Architecture - FIAP (Postgraduate, finished 2024)",
     "ui": {
       "role": "Full-stack developer",
       "work": "Work",
@@ -52,7 +52,7 @@
           "Playwright"
         ],
         "media": "your-virtual-trainer.mp4",
-        "speed": 0.6,
+        "speed": 0.4,
         "poster": "your-virtual-trainer.jpg",
         "credit": {
           "text": "Exercise images © Gym visual",
@@ -82,7 +82,7 @@
       "img": "swisscom.png",
       "projects": [
         {
-          "title": "DevOps Engineer, Level 3 (2024 - Today)",
+          "title": "DevOps Engineer, Level 3 (Sep 2024 - Today)",
           "technologies": [
             "Java 17+",
             "Spring Boot",
@@ -92,13 +92,13 @@
             "Flyway",
             "GitLab CI/CD",
             "Cloud Infrastructure",
-            "Claude AI"
+            "GitHub Copilot"
           ],
-          "description": "I have technical ownership of a complex ecosystem with <b>25+ backend systems</b>, built mainly with Java 17, Spring Boot and Micronaut. I use <b>AI as a daily engineering tool</b>, with Claude helping me to understand legacy code, plan refactorings, write tests and documentation, and review changes. I follow good practices: clear context, small steps, automated tests, no confidential data in prompts, and my own review of everything before it is merged. <br /> I modernize legacy workloads by migrating VM-based scripts and processes to a <b>cloud-native environment</b>, and I move business logic step by step from PL/SQL into Java services, which makes it easier to scale and maintain. I also build internal tools and dashboards that support the monthly financial closing, project tracking and third-party documentation. <br /> Main achievements: I standardized and consolidated the <b>CI/CD pipelines</b> of multiple systems, which significantly reduced operational complexity. I also designed and implemented a <b>database versioning and deployment strategy with Flyway</b>, fully integrated into those pipelines, for better traceability, consistency and release safety.",
-          "shortDescription": "<ul> <li>Technical ownership of <b>25+ backend systems</b> in Java 17, Spring Boot and Micronaut.</li> <li><b>AI as a daily engineering tool</b>: Claude for legacy code, refactoring, tests and reviews, with small steps, automated tests, no confidential data in prompts, and my own review of every change.</li> <li>Migrating VM-based workloads to a <b>cloud-native environment</b>.</li> <li>Moving business logic from PL/SQL into Java services.</li> <li>Internal tools and dashboards for the monthly financial closing.</li> </ul> Achievements: <ul> <li>Standardized <b>CI/CD pipelines</b> across multiple systems.</li> <li><b>Database versioning with Flyway</b>, integrated into the pipelines.</li> </ul>"
+          "description": "I have technical ownership of a complex ecosystem with <b>25+ backend systems</b>, built mainly with Java 17, Spring Boot and Micronaut. I use <b>AI as a daily engineering tool</b>, with GitHub Copilot helping me to understand legacy code, plan refactorings, write tests and documentation, and review changes. I follow good practices: clear context, small steps, automated tests, no confidential data in prompts, and my own review of everything before it is merged. <br /> I modernize legacy workloads by migrating VM-based scripts and processes to a <b>cloud-native environment</b>, and I move business logic step by step from PL/SQL into Java services, which makes it easier to scale and maintain. I also build internal tools and dashboards that support the monthly financial closing, project tracking and third-party documentation. <br /> Main achievements: I standardized and consolidated the <b>CI/CD pipelines</b> of multiple systems, which significantly reduced operational complexity. I also designed and implemented a <b>database versioning and deployment strategy with Flyway</b>, fully integrated into those pipelines, for better traceability, consistency and release safety.",
+          "shortDescription": "<ul> <li>Technical ownership of <b>25+ backend systems</b> in Java 17, Spring Boot and Micronaut.</li> <li><b>AI as a daily engineering tool</b>: GitHub Copilot for legacy code, refactoring, tests and reviews, with small steps, automated tests, no confidential data in prompts, and my own review of every change.</li> <li>Migrating VM-based workloads to a <b>cloud-native environment</b>.</li> <li>Moving business logic from PL/SQL into Java services.</li> <li>Internal tools and dashboards for the monthly financial closing.</li> </ul> Achievements: <ul> <li>Standardized <b>CI/CD pipelines</b> across multiple systems.</li> <li><b>Database versioning with Flyway</b>, integrated into the pipelines.</li> </ul>"
         },
         {
-          "title": "DevOps Engineer, Level 2 (Sep 2022 - 2024)",
+          "title": "DevOps Engineer, Level 2 (Sep 2022 - Sep 2024)",
           "technologies": [
             "Java 17",
             "Spring Boot",
