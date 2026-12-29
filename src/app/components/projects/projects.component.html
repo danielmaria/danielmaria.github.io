@@ -4,7 +4,7 @@
     <p class="lead-text">{{ "ui.projects_lead" | translate }}</p>
     <div class="list">
       <article *ngFor="let project of visible; let i = index" class="project" data-aos="fade-up" [attr.data-aos-delay]="(i % 2) * 150">
-        <app-phone [media]="project.media" [poster]="project.poster" [name]="project.name"></app-phone>
+        <app-phone [media]="project.media" [poster]="project.poster" [speed]="project.speed ?? 1" [name]="project.name"></app-phone>
         <div class="details">
           <p class="status"><span class="beat"></span>{{ "ui.supported" | translate }}</p>
           <h3>{{ project.name }}</h3>
@@ -14,8 +14,11 @@
             <span *ngFor="let technology of project.technologies" class="chip">{{ technology }}</span>
           </div>
           <p *ngIf="project.url || project.repository" class="links">
-            <a *ngIf="project.url" [href]="project.url">{{ "ui.open_project" | translate }}</a>
-            <a *ngIf="project.repository" [href]="project.repository">{{ "ui.source_code" | translate }}</a>
+            <a *ngIf="project.url" class="action" [href]="project.url" target="_blank" rel="noopener">
+              {{ "ui.open_project" | translate }}
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a *ngIf="project.repository" class="action plain" [href]="project.repository" target="_blank" rel="noopener">{{ "ui.source_code" | translate }}</a>
           </p>
           <p *ngIf="project.credit" class="credit"><a [href]="project.credit.url">{{ project.credit.text }}</a></p>
         </div>

@@ -9,6 +9,7 @@ import { AfterViewInit, Component, ElementRef, Input, OnDestroy, ViewChild } fro
 export class PhoneComponent implements AfterViewInit, OnDestroy {
   @Input() media?: string;
   @Input() poster?: string;
+  @Input() speed = 1;
   @Input() name = '';
 
   @ViewChild('video') video?: ElementRef<HTMLVideoElement>;
@@ -55,6 +56,7 @@ export class PhoneComponent implements AfterViewInit, OnDestroy {
 
   private play(video: HTMLVideoElement): void {
     // A browser may refuse to autoplay (battery saver, for one); the button still works.
+    video.playbackRate = this.speed;
     video.play().catch(() => undefined);
   }
 }

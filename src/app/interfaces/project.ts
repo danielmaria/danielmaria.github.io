@@ -5,6 +5,8 @@ export interface Project {
   technologies?: string[];
   /** File in src/assets/projects/: a video (.mp4, .webm) or an image (.gif, .webp). */
   media?: string;
+  /** Playback speed of the video: 1 is normal, 0.5 is half. */
+  speed?: number;
   /** Still image in src/assets/projects/ shown until the video plays. */
   poster?: string;
   url?: string;

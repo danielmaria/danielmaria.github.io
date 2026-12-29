@@ -23,6 +23,16 @@ describe('PhoneComponent', () => {
     expect(has('video')).toBeTrue();
   });
 
+  it('should play at the given speed', () => {
+    component.media = 'demo.mp4';
+    component.speed = 0.6;
+    fixture.detectChanges();
+    const video: HTMLVideoElement = fixture.nativeElement.querySelector('video');
+    spyOn(video, 'play').and.resolveTo();
+    component.toggle(video);
+    expect(video.playbackRate).toBeCloseTo(0.6);
+  });
+
   it('should show an image for gif', () => {
     component.media = 'demo.gif';
     fixture.detectChanges();

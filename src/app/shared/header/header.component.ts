@@ -22,7 +22,7 @@ export class HeaderComponent {
 
   readonly degrees = ['posDegree', 'firstDegree', 'secondDegree'];
 
-  readonly orbit = ['Java', 'Spring', 'Kafka', 'Angular', 'AWS', 'MongoDB', 'Quarkus', 'Python'].map(
+  readonly orbit = ['Java', 'Claude AI', 'Spring Boot', 'GitLab CI', 'Micronaut', 'React', 'Kafka', 'Angular'].map(
     (name, i, all) => ({ name, angle: (i * 360) / all.length })
   );
 

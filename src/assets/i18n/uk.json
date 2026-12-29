@@ -1,5 +1,5 @@
 {
-    "apresentation": "I have been working professionally with software programming since 2016. Most of my day I work mainly with Java backend, with the Spring framework. I have had contact with other frameworks, such as PrimeFaces, JPA and JSF. In my work I mostly use MongoDB for databases, but eventually I use Oracle. I seek to improve my knowledge in programming and software development, applying my skills to the company's projects and needs.",
+    "apresentation": "I have been working professionally with software since 2016, in the financial, academic, banking, tourism and telecom sectors. Day to day I work mainly on Java backends with Spring Boot and Micronaut, and on the CI/CD pipelines that deliver them. AI is part of how I work: I use Claude to explore code, plan, write and test, with clear context, small steps and automated tests. I review every change myself, and I stay responsible for the result.",
     "firstDegree": "Information Systems - PUCRS (finished 2020)",
     "secondDegree": "Physical Education - PUCRS (finished 2015)",
     "posDegree": "Software Architecture - FIAP (Postgraduate, finished 2023)",
@@ -52,6 +52,7 @@
           "Playwright"
         ],
         "media": "your-virtual-trainer.mp4",
+        "speed": 0.6,
         "poster": "your-virtual-trainer.jpg",
         "credit": {
           "text": "Exercise images © Gym visual",
@@ -75,21 +76,46 @@
       }
     ],
     "experience_swisscom": {
-      "date":"Sep 2022 - Today",
-      "location":"Swisscom",
-      "position":"Senior Software Engineer",
+      "date": "Sep 2022 - Today",
+      "location": "Swisscom",
+      "position": "DevOps Engineer",
       "img": "swisscom.png",
       "projects": [
-         {
-            "title":"Swisscom uCPE:",
-            "technologies" : [
-               "Java 11", "Python 3", "Flask", "Cloud Foundry", "Jenkins", "Angular 14+", "Newman", "Kafka"
-            ],
-            "description": "I was responsible for creating systems, dashboards, and alarms to manage and reduce response time in the event of failures in a project aimed at developing a new connectivity product. This product aimed to virtualize expensive solutions, providing the same functionality at a much more affordable price. To accomplish this work, I utilized technologies such as Java, Python, Cloud Foundry, Jenkins, Angular, and Kafka. <br /> Within the context of this project, system creation involved designing and implementing applications and platforms that allowed users to access and utilize connectivity resources efficiently and cost-effectively. Additionally, I developed custom dashboards that provided a comprehensive view of system performance and availability, enabling quick identification and resolution of issues. I also implemented alarms and monitoring mechanisms to alert the team in real-time of any failures or anomalies, ensuring a prompt and effective response. <br /> This experience allowed me to gain deep knowledge of the utilized technologies, such as Java, Python, Cloud Foundry, Jenkins, Angular, and Kafka. Furthermore, I honed my skills in integrating different software components, ensuring a cohesive and scalable solution. Through the use of these technologies, I was able to contribute to the success of the project by offering an innovative and affordable solution in the connectivity market.",
-            "shortDescription": "<ul> <li>Creating <b>systems, dashboards, and alarms</b> to manage and reduce response time in case of failures.</li> </ul> Goals: <ul> <li>Developing a new connectivity product that <u>virtualized expensive solutions</u> at a more affordable price.</li> </ul> Technologies used: <ul> <li><i>Java, Python, Cloud Foundry, Jenkins, Angular, and Kafka</i>.</li> </ul> Achievements: <ul> <li>Gaining in-depth knowledge of these technologies.</li> <li>Contributing to the success of the project by offering an innovative and affordable solution in the connectivity market.</li> </ul>" 
-         }
+        {
+          "title": "DevOps Engineer, Level 3 (2024 - Today)",
+          "technologies": [
+            "Java 17+",
+            "Spring Boot",
+            "Micronaut",
+            "SQL",
+            "PL/SQL",
+            "Flyway",
+            "GitLab CI/CD",
+            "Cloud Infrastructure",
+            "Claude AI"
+          ],
+          "description": "I have technical ownership of a complex ecosystem with <b>25+ backend systems</b>, built mainly with Java 17, Spring Boot and Micronaut. I use <b>AI as a daily engineering tool</b>, with Claude helping me to understand legacy code, plan refactorings, write tests and documentation, and review changes. I follow good practices: clear context, small steps, automated tests, no confidential data in prompts, and my own review of everything before it is merged. <br /> I modernize legacy workloads by migrating VM-based scripts and processes to a <b>cloud-native environment</b>, and I move business logic step by step from PL/SQL into Java services, which makes it easier to scale and maintain. I also build internal tools and dashboards that support the monthly financial closing, project tracking and third-party documentation. <br /> Main achievements: I standardized and consolidated the <b>CI/CD pipelines</b> of multiple systems, which significantly reduced operational complexity. I also designed and implemented a <b>database versioning and deployment strategy with Flyway</b>, fully integrated into those pipelines, for better traceability, consistency and release safety.",
+          "shortDescription": "<ul> <li>Technical ownership of <b>25+ backend systems</b> in Java 17, Spring Boot and Micronaut.</li> <li><b>AI as a daily engineering tool</b>: Claude for legacy code, refactoring, tests and reviews, with small steps, automated tests, no confidential data in prompts, and my own review of every change.</li> <li>Migrating VM-based workloads to a <b>cloud-native environment</b>.</li> <li>Moving business logic from PL/SQL into Java services.</li> <li>Internal tools and dashboards for the monthly financial closing.</li> </ul> Achievements: <ul> <li>Standardized <b>CI/CD pipelines</b> across multiple systems.</li> <li><b>Database versioning with Flyway</b>, integrated into the pipelines.</li> </ul>"
+        },
+        {
+          "title": "DevOps Engineer, Level 2 (Sep 2022 - 2024)",
+          "technologies": [
+            "Java 17",
+            "Spring Boot",
+            "Kafka",
+            "MariaDB",
+            "NoSQL",
+            "GitLab CI/CD",
+            "Prometheus",
+            "Grafana",
+            "Newman",
+            "Angular"
+          ],
+          "description": "I developed backend services and internal tools to <b>manage and operate customer network devices</b>, and implemented and maintained the <b>certificate lifecycle management</b> that keeps device communication secure. I also monitored end-to-end traffic and system health, so that failures were detected and solved faster. <br /> Main achievements: I contributed to a solution that <b>virtualizes network hardware</b>, letting customers use simpler devices and reducing operational costs. I also improved system reliability and incident response through better monitoring and automation.",
+          "shortDescription": "<ul> <li>Backend services and internal tools to <b>manage customer network devices</b>.</li> <li><b>Certificate lifecycle management</b> for secure device communication.</li> <li>Monitoring of end-to-end traffic and system health.</li> </ul> Achievements: <ul> <li>Contributed to the <b>virtualization of network hardware</b>, reducing operational costs.</li> <li>Better reliability and incident response through monitoring and automation.</li> </ul>"
+        }
       ]
-   },
+    },
     "experience_cocus": {
       "date":"Sep 2021 - Sep 2022",
       "location":"COCUS Portugal",
