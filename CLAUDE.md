@@ -10,6 +10,8 @@ Prefix **every** git command with the proxy unset, in the same shell invocation:
 unset http_proxy && unset https_proxy && unset HTTP_PROXY && unset HTTPS_PROXY && git status
 ```
 
+Never add Claude as a co-author: no `Co-Authored-By: Claude` line in any commit message.
+
 ## Commands
 
 ```bash
