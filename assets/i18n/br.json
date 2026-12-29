@@ -1,24 +1,137 @@
 {
-    "apresentation":"Trabalho profissionalmente com programação de software desde 2016. Na maior parte do meu dia trabalho principalmente com backend Java, com o framework Spring. Já tive contato com outros frameworks, tais como PrimeFaces, JPA e JSF. Em meu trabalho utilizo na maior parte das vezes MongoDB para banco de dados, mas eventualmente utilizo Oracle. Busco aprimorar meus conhecimentos em programação e em desenvolvimento de software, aplicando minhas habilidades nos projetos e necessidades da empresa.",
+    "apresentation": "Trabalho profissionalmente com software desde 2016, nos setores financeiro, acadêmico, bancário, de turismo e de telecomunicações. No dia a dia trabalho principalmente com backend Java, usando Spring Boot e Micronaut, e com os pipelines de CI/CD que fazem as entregas. A IA faz parte da minha forma de trabalhar: uso o GitHub Copilot todos os dias na empresa e o Claude em projetos pessoais e em outros trabalhos profissionais. Com eles, exploro código, planejo, escrevo e testo, com contexto claro, passos pequenos e testes automatizados. Reviso cada mudança e continuo responsável pelo resultado.",
     "firstDegree":"Sistema de informação - PUCRS (concluído 2020)",
     "secondDegree":"Bacharelado em Educação Física e Ciências do Desporto - PUCRS (concluído 2015)",
-    "posDegree": "Software Architecture - FIAP (Pós graduação, concluído 2023)",
+    "posDegree": "Software Architecture - FIAP (Pós graduação, concluído 2024)",
+    "ui": {
+      "role": "Desenvolvedor full-stack",
+      "work": "Experiência",
+      "projects": "Projetos",
+      "certificates": "Certificados",
+      "read_more": "Ler mais",
+      "read_less": "Ler menos",
+      "projects_title": "Projetos que criei e ainda mantenho",
+      "projects_lead": "Coisas que eu mesmo fiz e mantenho no ar: correções, atualizações e ajuda para quem usa.",
+      "supported": "Com suporte",
+      "open_project": "Abrir projeto",
+      "source_code": "Código-fonte",
+      "play": "Reproduzir vídeo",
+      "pause": "Pausar vídeo",
+      "no_media": "A gravação entra aqui",
+      "certificates_total": "{{count}} cursos, cerca de {{hours}} horas, de {{from}} a {{to}}.",
+      "find_certificate": "Buscar certificado",
+      "show_all": "Mostrar todos os {{count}}",
+      "show_fewer": "Mostrar menos",
+      "no_pdf": "Sem PDF",
+      "no_match": "Nenhum certificado corresponde à busca."
+    },
+    "projects": [
+      {
+        "name": "Purezza Sorvetão",
+        "description": "Site e pedidos online de uma sorveteria artesanal de sorvetes proteicos do Rio Grande do Sul. O cliente escolhe a região, vê os sabores, consulta a tabela nutricional e monta um pedido que segue pelo WhatsApp.",
+        "since": "Desde março de 2025",
+        "technologies": [
+          "React",
+          "Google Sheets",
+          "WhatsApp",
+          "Firebase Hosting"
+        ],
+        "media": "purezza.mp4",
+        "poster": "purezza.jpg",
+        "url": "https://purezzasorvetao.web.app/"
+      },
+      {
+        "name": "Your Virtual Trainer",
+        "description": "O Your Virtual Trainer é um aplicativo web pensado para o celular, em que personal trainers montam treinos e fazem avaliações dos seus alunos. Os alunos seguem o plano, registram cada treino e acompanham sua evolução, em português ou inglês.",
+        "since": "Desde outubro de 2025",
+        "technologies": [
+          "React 19",
+          "Vite",
+          "PWA",
+          "Firebase",
+          "Playwright"
+        ],
+        "media": "your-virtual-trainer.mp4",
+        "speed": 0.4,
+        "poster": "your-virtual-trainer.jpg",
+        "url": "https://yourvirtualtrainer.web.app/",
+        "credit": {
+          "text": "Imagens dos exercícios © Gym visual",
+          "url": "https://gymvisual.com/"
+        }
+      },
+      {
+        "name": "Farol da Bruxa",
+        "description": "Farol da Bruxa é o site e a área do cliente de um serviço de tarot terapêutico, onde as leituras ficam registradas com cartas, anotações e uma linha do tempo de possíveis acontecimentos e conselhos. A taróloga cria cada sessão, e os consulentes entram com o Google para rever as leituras, reagir à linha do tempo e escrever no diário.",
+        "since": "Desde julho de 2026",
+        "technologies": [
+          "Astro 5",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS 4",
+          "Firebase"
+        ],
+        "media": "farol-da-bruxa.mp4",
+        "poster": "farol-da-bruxa.jpg",
+        "url": "https://faroldabruxa.web.app"
+      },
+      {
+        "name": "Agile Team Poker",
+        "description": "O Agile Team Poker é um jogo de cartas gratuito e em tempo real no qual a equipe vota em segredo como se sente sobre 20 afirmações a respeito do seu trabalho e para onde cada uma está caminhando, depois revela as cartas e recebe um relatório. É usado por equipes ágeis e por quem as facilita, como Scrum Masters, para avaliar a saúde da equipe e decidir o que discutir e melhorar.",
+        "since": "Desde outubro de 2024",
+        "technologies": [
+          "React 18",
+          "TypeScript",
+          "Material UI 6",
+          "Firebase",
+          "GitHub Actions"
+        ],
+        "media": "agile-team-poker.mp4",
+        "poster": "agile-team-poker.jpg",
+        "repository": "https://github.com/danielmaria/agile-team-poker"
+      }
+    ],
     "experience_swisscom": {
-      "date":"Sep 2022 - Today",
-      "location":"Swisscom",
-      "position":"Senior Software Engineer",
+      "date": "Set. 2022 - Hoje",
+      "location": "Swisscom",
+      "position": "DevOps Engineer",
       "img": "swisscom.png",
       "projects": [
-         {
-            "title":"Swisscom uCPE:",
-            "technologies" : [
-               "Java 11", "Python 3", "Flask", "Clound Fondary", "Jenkins", "Angular 14+", "Newman", "Kafka"
-            ],
-            "description": "Desempenhei um papel crucial na criação de sistemas, dashboards e alarmes com o objetivo de gerenciar e reduzir o tempo de resposta em situações de falha em um projeto voltado para o desenvolvimento de um novo produto de conectividade. O principal objetivo desse produto era virtualizar soluções caras, proporcionando a mesma funcionalidade por um preço muito mais acessível. Para atingir esse objetivo, utilizei um conjunto diversificado de tecnologias, como Java, Python, Cloud Foundry, Jenkins, Angular e Kafka.<br /> No contexto desse projeto, a criação de sistemas envolveu a concepção e implementação de aplicativos e plataformas que permitiam aos usuários acessar e utilizar os recursos de conectividade de maneira eficiente e econômica. Além disso, desenvolvi dashboards personalizados que forneciam uma visão abrangente do desempenho e da disponibilidade do sistema, permitindo uma rápida identificação e resolução de problemas. Também implementei alarmes e mecanismos de monitoramento para alertar a equipe em tempo real sobre quaisquer falhas ou anomalias, garantindo uma resposta rápida e eficaz. <br /> Essa experiência me permitiu adquirir um profundo conhecimento das tecnologias utilizadas, como Java, Python, Cloud Foundry, Jenkins, Angular e Kafka. Além disso, pude aprimorar minhas habilidades na integração de diferentes componentes de software, garantindo uma solução coesa e escalável. Através do uso dessas tecnologias, fui capaz de contribuir para o sucesso do projeto, oferecendo uma solução inovadora e acessível no mercado de conectividade.",
-            "shortDescription": "<ul> <li>Desempenhei um papel crucial na criação de <b>sistemas, dashboards e alarmes</b> para gerenciar e reduzir o tempo de resposta em situações de falha.</li> <li>O principal objetivo era desenvolver um novo produto de conectividade que <u>virtualizasse soluções caras</u> por um preço mais acessível.</li> <li>Utilizei uma variedade de tecnologias, como <i>Java, Python, Cloud Foundry, Jenkins, Angular e Kafka</i>.</li> </ul> Destaque: <ul> <li>A criação de sistemas eficientes para otimizar a gestão e a redução do tempo de resposta em casos de falhas.</li> <li>O desenvolvimento de um produto inovador que oferece a mesma funcionalidade por um preço mais acessível.</li> <li>O uso de uma variedade de tecnologias para alcançar os objetivos do projeto.</li> </ul>"
-         }
+        {
+          "title": "DevOps Engineer, Nível 3 (Set. 2024 - Hoje)",
+          "technologies": [
+            "Java 17+",
+            "Spring Boot",
+            "Micronaut",
+            "SQL",
+            "PL/SQL",
+            "Flyway",
+            "GitLab CI/CD",
+            "Cloud Infrastructure",
+            "GitHub Copilot"
+          ],
+          "description": "Sou responsável técnico por um ecossistema complexo com <b>mais de 25 sistemas backend</b>, feitos principalmente com Java 17, Spring Boot e Micronaut. Uso <b>IA como ferramenta diária de engenharia</b>: o GitHub Copilot me ajuda a entender código legado, planejar refatorações, escrever testes e documentação e revisar mudanças. Sigo boas práticas: contexto claro, passos pequenos, testes automatizados, nenhum dado confidencial nos prompts e a minha própria revisão de tudo antes do merge. <br /> Modernizo sistemas legados migrando scripts e processos de máquinas virtuais para um <b>ambiente cloud-native</b> e levo, aos poucos, regras de negócio de PL/SQL para serviços Java, o que facilita escalar e manter. Também crio ferramentas internas e dashboards que apoiam o fechamento financeiro mensal, o acompanhamento de projetos e a documentação de terceiros. <br /> Principais conquistas: padronizei e consolidei os <b>pipelines de CI/CD</b> de vários sistemas, reduzindo bastante a complexidade operacional. Também projetei e implementei uma <b>estratégia de versionamento e deploy de banco de dados com Flyway</b>, totalmente integrada a esses pipelines, com mais rastreabilidade, consistência e segurança nas entregas.",
+          "shortDescription": "<ul> <li>Responsável técnico por <b>mais de 25 sistemas backend</b> em Java 17, Spring Boot e Micronaut.</li> <li><b>IA como ferramenta diária de engenharia</b>: GitHub Copilot para código legado, refatoração, testes e revisões, com passos pequenos, testes automatizados, nenhum dado confidencial nos prompts e a minha revisão de cada mudança.</li> <li>Migração de processos em máquinas virtuais para um <b>ambiente cloud-native</b>.</li> <li>Migração de regras de negócio de PL/SQL para serviços Java.</li> <li>Ferramentas internas e dashboards para o fechamento financeiro mensal.</li> </ul> Conquistas: <ul> <li><b>Pipelines de CI/CD</b> padronizados em vários sistemas.</li> <li><b>Versionamento de banco de dados com Flyway</b>, integrado aos pipelines.</li> </ul>"
+        },
+        {
+          "title": "DevOps Engineer, Nível 2 (Set. 2022 - Set. 2024)",
+          "technologies": [
+            "Java 17",
+            "Spring Boot",
+            "Kafka",
+            "MariaDB",
+            "NoSQL",
+            "GitLab CI/CD",
+            "Prometheus",
+            "Grafana",
+            "Newman",
+            "Angular"
+          ],
+          "description": "Desenvolvi serviços backend e ferramentas internas para <b>gerenciar e operar dispositivos de rede dos clientes</b>, e implementei e mantive a <b>gestão do ciclo de vida de certificados</b>, que garante a comunicação segura dos dispositivos. Também monitorei o tráfego de ponta a ponta e a saúde dos sistemas, para detectar e resolver falhas mais rápido. <br /> Principais conquistas: contribuí para uma solução que <b>virtualiza hardware de rede</b>, permitindo que os clientes usem dispositivos mais simples e reduzindo custos operacionais. Também melhorei a confiabilidade e a resposta a incidentes com mais monitoramento e automação.",
+          "shortDescription": "<ul> <li>Serviços backend e ferramentas internas para <b>gerenciar dispositivos de rede dos clientes</b>.</li> <li><b>Gestão do ciclo de vida de certificados</b> para a comunicação segura dos dispositivos.</li> <li>Monitoramento do tráfego de ponta a ponta e da saúde dos sistemas.</li> </ul> Conquistas: <ul> <li>Contribuição para a <b>virtualização de hardware de rede</b>, reduzindo custos operacionais.</li> <li>Mais confiabilidade e melhor resposta a incidentes com monitoramento e automação.</li> </ul>"
+        }
       ]
-   },
+    },
     "experience_cocus": {
       "date":"Set. 2021 - Set. 2022",
       "location":"COCUS Portugal",
