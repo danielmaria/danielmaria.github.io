@@ -1,7 +1,8 @@
 import { NgModule, Pipe, PipeTransform } from '@angular/core';
 
 @Pipe({
-  name: 'hoursAvg'
+    name: 'hoursAvg',
+    standalone: false
 })
 export class HoursAvgPipe implements PipeTransform {
 

@@ -2,9 +2,10 @@ import { AfterViewInit, Component } from '@angular/core';
 import Aos from 'aos';
 
 @Component({
-  selector: 'app-home',
-  templateUrl: './home.component.html',
-  styleUrls: ['./home.component.css'],
+    selector: 'app-home',
+    templateUrl: './home.component.html',
+    styleUrls: ['./home.component.css'],
+    standalone: false
 })
 export class HomeComponent implements AfterViewInit {
   /** Translation keys of the jobs, newest first. */

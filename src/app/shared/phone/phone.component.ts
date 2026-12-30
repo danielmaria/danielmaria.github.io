@@ -2,9 +2,10 @@ import { AfterViewInit, Component, ElementRef, Input, OnDestroy, ViewChild } fro
 
 /** A phone frame that plays a project's screen recording while it is on screen. */
 @Component({
-  selector: 'app-phone',
-  templateUrl: './phone.component.html',
-  styleUrls: ['./phone.component.css'],
+    selector: 'app-phone',
+    templateUrl: './phone.component.html',
+    styleUrls: ['./phone.component.css'],
+    standalone: false
 })
 export class PhoneComponent implements AfterViewInit, OnDestroy {
   @Input() media?: string;

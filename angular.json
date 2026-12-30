@@ -70,10 +70,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "danielmaria.github.io:build:production"
+              "buildTarget": "danielmaria.github.io:build:production"
             },
             "development": {
-              "browserTarget": "danielmaria.github.io:build:development"
+              "buildTarget": "danielmaria.github.io:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -81,7 +81,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "danielmaria.github.io:build"
+            "buildTarget": "danielmaria.github.io:build"
           }
         },
         "test": {
