@@ -2,10 +2,9 @@ import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule, provideZoneChangeDetection } from '@angular/core';
 
-import { TranslateLoader, TranslateModule } from '@ngx-translate/core';
-import { TranslateHttpLoader } from '@ngx-translate/http-loader';
+import { TranslateModule } from '@ngx-translate/core';
+import { provideTranslateHttpLoader } from '@ngx-translate/http-loader';
 import {
-  HttpClient,
   provideHttpClient,
   withInterceptorsFromDi,
   withXhr,
@@ -55,11 +54,7 @@ const icons = {
     BrowserModule,
     NgxBootstrapIconsModule.pick(icons),
     TranslateModule.forRoot({
-      loader: {
-        provide: TranslateLoader,
-        useFactory: httpTranslateLoader,
-        deps: [HttpClient],
-      },
+      loader: provideTranslateHttpLoader(),
     }),
     NgbModule,
     PdfViewerModule,
@@ -71,7 +66,3 @@ export class AppModule {}
 platformBrowserDynamic().bootstrapModule(AppModule, {
   applicationProviders: [provideZoneChangeDetection()],
 });
-
-export function httpTranslateLoader(http: HttpClient) {
-  return new TranslateHttpLoader(http);
-}
