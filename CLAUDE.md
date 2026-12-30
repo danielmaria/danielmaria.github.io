@@ -15,7 +15,7 @@ Never add Claude as a co-author: no `Co-Authored-By: Claude` line in any commit 
 ## Commands
 
 ```bash
-npm ci                    # install (CI uses Node 18); CYPRESS_INSTALL_BINARY=0 skips the Cypress download
+npm ci                    # install (CI uses Node 24; 24.15 or newer is needed); CYPRESS_INSTALL_BINARY=0 skips the Cypress download
 npm start                 # dev server on http://localhost:4200
 npm run build             # production build into dist/danielmaria.github.io
 npm test                  # Karma/Jasmine, headless Chrome, single run
@@ -26,7 +26,9 @@ npm run cypress:run -- --spec cypress/e2e/header.cy.ts     # single e2e spec (ne
 
 There is no linter configured.
 
-The production build warns about the 500 kB initial bundle budget but fails at 1 MB; it is already at about 1,019 kB (the limit is 1,024), so be careful when adding dependencies.
+The production build warns about the 500 kB initial bundle budget but fails at 1 MB; it is at about 583 kB. pdf.js is loaded on demand: `app-pdf-viewer` wraps `app-pdf-frame` in `@defer`, so keep `PdfViewerModule` imported only there.
+
+Keep `@ngx-translate/core` at 15: from 16 on, numbers and booleans inside translated objects come out `undefined`, which breaks course durations and project `speed`/`draft`. Keep `ng2-pdf-viewer` at 10: 11 ships a pdf.js that needs very new browsers.
 
 ## Deployment
 
@@ -34,7 +36,7 @@ A push to `master` triggers `.github/workflows/build-deploy.yml`, which builds a
 
 ## Architecture
 
-Single-page Angular 17 résumé site: NgModule-based (everything is declared in `src/app/app.module.ts`), with no router and no backend.
+Single-page Angular 22 résumé site: NgModule-based (everything is declared in `src/app/app.module.ts`), with no router and no backend.
 
 **The content lives in the translation files, not in the components.** `src/assets/i18n/uk.json` (English, default) and `br.json` (Portuguese) hold plain strings and also whole objects and arrays. `HomeComponent`'s template passes them through the `translate` pipe straight into component inputs, e.g. `[courses]="'courses' | translate"`; until the file loads, those inputs are not arrays. Interface labels are under `ui`. The shapes are in `src/app/interfaces/`. Consequently:
 

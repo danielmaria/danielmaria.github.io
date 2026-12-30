@@ -9,7 +9,7 @@ describe('AppComponent', () => {
   let el: DebugElement;
 
   beforeEach(async () => {
-    const translateSpy = jasmine.createSpyObj('TranslateService', ['addLangs', 'setFallbackLang'])
+    const translateSpy = jasmine.createSpyObj('TranslateService', ['addLangs', 'setDefaultLang'])
     
     await TestBed.configureTestingModule({
 

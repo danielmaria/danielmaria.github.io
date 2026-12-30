@@ -1,7 +1,7 @@
 # Daniel Maria da Silva: portfolio
 
 [![Test, Build and Deploy](https://github.com/danielmaria/danielmaria.github.io/actions/workflows/build-deploy.yml/badge.svg)](https://github.com/danielmaria/danielmaria.github.io/actions/workflows/build-deploy.yml)
-[![Angular 17](https://img.shields.io/badge/Angular-17-dd0031?logo=angular)](https://angular.dev/)
+[![Angular 22](https://img.shields.io/badge/Angular-22-dd0031?logo=angular)](https://angular.dev/)
 
 My résumé and portfolio in a single page: who I am, the projects I build and support, my work experience and my certificates, in English and Portuguese.
 
@@ -30,11 +30,11 @@ My résumé and portfolio in a single page: who I am, the projects I build and s
 
 ## Built with
 
-Angular 17, TypeScript, Bootstrap 5, ngx-translate and AOS. Tested with Jasmine, Karma and Cypress. Hosted on GitHub Pages.
+Angular 22, TypeScript, Bootstrap 5, ngx-translate and AOS. Tested with Jasmine, Karma and Cypress. Hosted on GitHub Pages.
 
 ## Run it locally
 
-You need Node.js 18 or 20.
+You need Node.js 24.15 or newer.
 
 ```bash
 git clone https://github.com/danielmaria/danielmaria.github.io.git
