@@ -4,7 +4,7 @@ import { NgModule } from '@angular/core';
 
 import { TranslateLoader, TranslateModule } from '@ngx-translate/core';
 import { TranslateHttpLoader } from '@ngx-translate/http-loader';
-import { HttpClient, HttpClientModule } from '@angular/common/http';
+import { HttpClient, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { NgxBootstrapIconsModule, linkedin, instagram, github, filePdf } from 'ngx-bootstrap-icons';
 import { PdfViewerModule } from 'ng2-pdf-viewer';
 
@@ -24,36 +24,29 @@ import { PdfViewerComponent } from './shared/pdf-viewer/pdf-viewer.component';
 const icons = {
   linkedin, instagram, github, filePdf
 };
-@NgModule({
-  declarations: [
-    AppComponent,
-    CoursesComponent,
-    HoursAvgPipe,
-    HeaderComponent,
-    FooterComponent,
-    HomeComponent,
-    ExperienceComponent,
-    PdfViewerComponent,
-    ProjectsComponent,
-    PhoneComponent,
-  ],
-  imports: [
-    BrowserModule,
-    NgxBootstrapIconsModule.pick(icons),
-    HttpClientModule,
-    TranslateModule.forRoot({
-      loader: {
-        provide: TranslateLoader,
-        useFactory: httpTranslateLoader,
-        deps: [HttpClient]
-      }
-    }),
-    NgbModule,
-    PdfViewerModule
-  ],
-  providers: [],
-  bootstrap: [AppComponent]
-})
+@NgModule({ declarations: [
+        AppComponent,
+        CoursesComponent,
+        HoursAvgPipe,
+        HeaderComponent,
+        FooterComponent,
+        HomeComponent,
+        ExperienceComponent,
+        PdfViewerComponent,
+        ProjectsComponent,
+        PhoneComponent,
+    ],
+    bootstrap: [AppComponent], imports: [BrowserModule,
+        NgxBootstrapIconsModule.pick(icons),
+        TranslateModule.forRoot({
+            loader: {
+                provide: TranslateLoader,
+                useFactory: httpTranslateLoader,
+                deps: [HttpClient]
+            }
+        }),
+        NgbModule,
+        PdfViewerModule], providers: [provideHttpClient(withInterceptorsFromDi())] })
 export class AppModule { }
 
 platformBrowserDynamic().bootstrapModule(AppModule);

@@ -14,16 +14,16 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/animations": "~17.1.0",
-    "@angular/common": "~17.1.0",
-    "@angular/compiler": "~17.1.0",
-    "@angular/core": "~17.1.0",
-    "@angular/forms": "~17.1.0",
-    "@angular/localize": "~17.1.0",
-    "@angular/platform-browser": "~17.1.0",
-    "@angular/platform-browser-dynamic": "~17.1.0",
-    "@angular/router": "~17.1.0",
-    "@ng-bootstrap/ng-bootstrap": "^16.0.0",
+    "@angular/animations": "~18.2.14",
+    "@angular/common": "~18.2.14",
+    "@angular/compiler": "~18.2.14",
+    "@angular/core": "~18.2.14",
+    "@angular/forms": "~18.2.14",
+    "@angular/localize": "~18.2.14",
+    "@angular/platform-browser": "~18.2.14",
+    "@angular/platform-browser-dynamic": "~18.2.14",
+    "@angular/router": "~18.2.14",
+    "@ng-bootstrap/ng-bootstrap": "^17.0.1",
     "@ngx-translate/core": "^15.0.0",
     "@ngx-translate/http-loader": "^8.0.0",
     "@popperjs/core": "^2.10.2",
@@ -33,12 +33,12 @@
     "ngx-bootstrap-icons": "^1.9.3",
     "rxjs": "~7.8.1",
     "tslib": "^2.3.0",
-    "zone.js": "~0.14.0"
+    "zone.js": "~0.14.10"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~17.1.0",
-    "@angular/cli": "~17.1.0",
-    "@angular/compiler-cli": "~17.1.0",
+    "@angular-devkit/build-angular": "~18.2.21",
+    "@angular/cli": "~18.2.21",
+    "@angular/compiler-cli": "~18.2.14",
     "@types/aos": "^3.0.7",
     "@types/jasmine": "~5.1.4",
     "@types/node": "^20.11.5",
@@ -50,6 +50,6 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
     "start-server-and-test": "^2.0.3",
-    "typescript": "~5.3.3"
+    "typescript": "~5.5.4"
   }
 }
