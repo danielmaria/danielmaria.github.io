@@ -26,7 +26,7 @@ My résumé and portfolio in a single page: who I am, the projects I build and s
 | Purezza Sorvetão | Website and online ordering for a protein ice cream maker | [Open](https://purezzasorvetao.web.app/) |
 | Your Virtual Trainer | Workout plans and progress tracking for coaches and their clients | [Open](https://yourvirtualtrainer.web.app/) |
 | Farol da Bruxa | Website and private client area for a therapeutic tarot service | [Open](https://faroldabruxa.web.app) |
-| Agile Team Poker | Real-time card game to assess the health of agile teams | [Code](https://github.com/danielmaria/agile-team-poker) |
+| Agile Team Poker | Real-time card game to assess the health of agile teams | [Open](https://agileteampoker.web.app/) |
 
 ## Built with
 
