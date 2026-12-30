@@ -26,7 +26,7 @@ npm run cypress:run -- --spec cypress/e2e/header.cy.ts     # single e2e spec (ne
 
 There is no linter configured.
 
-The production build warns about the 500 kB initial bundle budget but fails at 1 MB; it is already at about 960 kB, so be careful when adding dependencies.
+The production build warns about the 500 kB initial bundle budget but fails at 1 MB; it is already at about 1,019 kB (the limit is 1,024), so be careful when adding dependencies.
 
 ## Deployment
 
