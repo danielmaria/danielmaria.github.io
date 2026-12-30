@@ -193,6 +193,20 @@
     "certification": "Certificação",
     "courses":[
       {
+         "title":"AI capabilities and limitations",
+         "date": "08/31/2026",
+         "company":"Claude Academy",
+         "duration": 212,
+         "certification":"claude-academy-badge-ai-capabilities-and-limitations"
+      },
+      {
+         "title":"Claude Code 101",
+         "date": "08/18/2026",
+         "company":"Claude Academy",
+         "duration": 90,
+         "certification":"claude-academy-badge-claude-code-101"
+      },
+      {
          "title":"Learning Jenkins",
          "date": "04/02/2023",
          "company":"Linkedin Learning",
