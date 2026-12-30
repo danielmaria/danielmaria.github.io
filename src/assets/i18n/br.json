@@ -193,6 +193,13 @@
     "certification": "Certificação",
     "courses":[
       {
+         "title":"Model Context Protocol: Advanced topics",
+         "date": "12/30/2026",
+         "company":"Claude Academy",
+         "duration": 90,
+         "certification":"claude-academy-badge-model-context-protocol-advanced-topics"
+      },
+      {
          "title":"AI capabilities and limitations",
          "date": "08/31/2026",
          "company":"Claude Academy",
