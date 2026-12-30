@@ -1,32 +1,36 @@
 <header class="wrap">
   <div class="bar">
     <div class="socials">
-      <a
-        *ngFor="let social of socials"
-        class="social-media-button pop"
-        [href]="social.url"
-        [attr.aria-label]="social.label"
-      >
-        <i-bs [name]="social.icon" width="22" height="22"></i-bs>
-      </a>
+      @for (social of socials; track social) {
+        <a
+          class="social-media-button pop"
+          [href]="social.url"
+          [attr.aria-label]="social.label"
+        >
+          <i-bs [name]="social.icon" width="22" height="22"></i-bs>
+        </a>
+      }
     </div>
     <nav>
-      <a *ngIf="hasProjects('projects' | translate)" href="#projects">{{ "ui.projects" | translate }}</a>
+      @if (hasProjects("projects" | translate)) {
+        <a href="#projects">{{ "ui.projects" | translate }}</a>
+      }
       <a href="#work">{{ "ui.work" | translate }}</a>
       <a href="#certificates">{{ "ui.certificates" | translate }}</a>
     </nav>
     <div class="languages">
-      <button
-        *ngFor="let language of languages"
-        type="button"
-        class="language"
-        [class.current]="isCurrent(language.code)"
-        [attr.aria-pressed]="isCurrent(language.code)"
-        [attr.aria-label]="language.name"
-        (click)="switchLanguage(language.code)"
-      >
-        {{ language.label }}
-      </button>
+      @for (language of languages; track language) {
+        <button
+          type="button"
+          class="language"
+          [class.current]="isCurrent(language.code)"
+          [attr.aria-pressed]="isCurrent(language.code)"
+          [attr.aria-label]="language.name"
+          (click)="switchLanguage(language.code)"
+        >
+          {{ language.label }}
+        </button>
+      }
     </div>
   </div>
 
@@ -36,22 +40,35 @@
       <span class="pulse late"></span>
       <span class="track"></span>
       <span class="halo"></span>
-      <img class="perfil-photo" src="assets/img/profile-pic.png" alt="Daniel Maria da Silva" />
+      <img
+        class="perfil-photo"
+        src="assets/img/profile-pic.png"
+        alt="Daniel Maria da Silva"
+      />
       <div class="orbit">
-        <div *ngFor="let tech of orbit; let odd = odd" class="arm" [style.transform]="'rotate(' + tech.angle + 'deg)'">
-          <div class="seat" [style.transform]="'translate(-50%, -50%) rotate(' + -tech.angle + 'deg)'">
-            <span class="moon" [class.light]="odd">{{ tech.name }}</span>
+        @for (tech of orbit; track tech; let odd = $odd) {
+          <div class="arm" [style.transform]="'rotate(' + tech.angle + 'deg)'">
+            <div
+              class="seat"
+              [style.transform]="
+                'translate(-50%, -50%) rotate(' + -tech.angle + 'deg)'
+              "
+            >
+              <span class="moon" [class.light]="odd">{{ tech.name }}</span>
+            </div>
           </div>
-        </div>
+        }
       </div>
     </div>
     <div class="intro">
       <p class="role">{{ "ui.role" | translate }}</p>
       <h1>Daniel Maria da Silva</h1>
-      <p *ngFor="let degree of degrees" class="degree" [id]="degree">
-        <strong>{{ (degree | translate).split("-")[0].trim() }}</strong>
-        <span>{{ (degree | translate).split("-")[1]?.trim() }}</span>
-      </p>
+      @for (degree of degrees; track degree) {
+        <p class="degree" [id]="degree">
+          <strong>{{ (degree | translate).split("-")[0].trim() }}</strong>
+          <span>{{ (degree | translate).split("-")[1]?.trim() }}</span>
+        </p>
+      }
     </div>
   </div>
 </header>

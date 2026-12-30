@@ -1,28 +1,75 @@
-<section *ngIf="visible.length" id="projects">
-  <div class="wrap">
-    <h2>{{ "ui.projects_title" | translate }}</h2>
-    <p class="lead-text">{{ "ui.projects_lead" | translate }}</p>
-    <div class="list">
-      <article *ngFor="let project of visible; let i = index" class="project" data-aos="fade-up" [attr.data-aos-delay]="(i % 2) * 150">
-        <app-phone [media]="project.media" [poster]="project.poster" [speed]="project.speed ?? 1" [name]="project.name"></app-phone>
-        <div class="details">
-          <p class="status"><span class="beat"></span>{{ "ui.supported" | translate }}</p>
-          <h3>{{ project.name }}</h3>
-          <p>{{ project.description }}</p>
-          <p *ngIf="project.since" class="since">{{ project.since }}</p>
-          <div class="chips">
-            <span *ngFor="let technology of project.technologies" class="chip">{{ technology }}</span>
-          </div>
-          <p *ngIf="project.url || project.repository" class="links">
-            <a *ngIf="project.url" class="action" [href]="project.url" target="_blank" rel="noopener">
-              {{ "ui.open_project" | translate }}
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-            </a>
-            <a *ngIf="project.repository" class="action plain" [href]="project.repository" target="_blank" rel="noopener">{{ "ui.source_code" | translate }}</a>
-          </p>
-          <p *ngIf="project.credit" class="credit"><a [href]="project.credit.url">{{ project.credit.text }}</a></p>
-        </div>
-      </article>
+@if (visible.length) {
+  <section id="projects">
+    <div class="wrap">
+      <h2>{{ "ui.projects_title" | translate }}</h2>
+      <p class="lead-text">{{ "ui.projects_lead" | translate }}</p>
+      <div class="list">
+        @for (project of visible; track project; let i = $index) {
+          <article
+            class="project"
+            data-aos="fade-up"
+            [attr.data-aos-delay]="(i % 2) * 150"
+          >
+            <app-phone
+              [media]="project.media"
+              [poster]="project.poster"
+              [speed]="project.speed ?? 1"
+              [name]="project.name"
+            ></app-phone>
+            <div class="details">
+              <p class="status">
+                <span class="beat"></span>{{ "ui.supported" | translate }}
+              </p>
+              <h3>{{ project.name }}</h3>
+              <p>{{ project.description }}</p>
+              @if (project.since) {
+                <p class="since">{{ project.since }}</p>
+              }
+              <div class="chips">
+                @for (technology of project.technologies; track technology) {
+                  <span class="chip">{{ technology }}</span>
+                }
+              </div>
+              @if (project.url || project.repository) {
+                <p class="links">
+                  @if (project.url) {
+                    <a
+                      class="action"
+                      [href]="project.url"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      {{ "ui.open_project" | translate }}
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        aria-hidden="true"
+                      >
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                      </svg>
+                    </a>
+                  }
+                  @if (project.repository) {
+                    <a
+                      class="action plain"
+                      [href]="project.repository"
+                      target="_blank"
+                      rel="noopener"
+                      >{{ "ui.source_code" | translate }}</a
+                    >
+                  }
+                </p>
+              }
+              @if (project.credit) {
+                <p class="credit">
+                  <a [href]="project.credit.url">{{ project.credit.text }}</a>
+                </p>
+              }
+            </div>
+          </article>
+        }
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+}

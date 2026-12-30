@@ -4,7 +4,9 @@
 
 <section id="work" class="wrap">
   <h2>{{ "ui.work" | translate }}</h2>
-  <app-experience *ngFor="let key of experiences" [experience]="key | translate"></app-experience>
+  @for (key of experiences; track key) {
+    <app-experience [experience]="key | translate"></app-experience>
+  }
 </section>
 
 <app-courses

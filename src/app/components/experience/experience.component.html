@@ -1,36 +1,51 @@
-<article *ngIf="experience" class="experience-element">
-  <div class="company" data-aos="fade-right">
-    <div class="company-info">
-      <img class="logo pop" src="assets/img/company/{{ experience.img }}" alt="" />
-      <h3 class="experience-location">{{ experience.location }}</h3>
-      <p class="experience-date">{{ experience.date }}</p>
-      <p class="experience-position">{{ experience.position }}</p>
-    </div>
-  </div>
-  <div class="projects">
-    <div *ngFor="let project of projects" class="experience-project" data-aos="fade-left">
-      <h4 class="project-title">{{ project.title }}</h4>
-      <div class="chips">
-        <span *ngFor="let technology of project.technologies" class="chip">{{ technology }}</span>
+@if (experience) {
+  <article class="experience-element">
+    <div class="company" data-aos="fade-right">
+      <div class="company-info">
+        <img
+          class="logo pop"
+          src="assets/img/company/{{ experience.img }}"
+          alt=""
+        />
+        <h3 class="experience-location">{{ experience.location }}</h3>
+        <p class="experience-date">{{ experience.date }}</p>
+        <p class="experience-position">{{ experience.position }}</p>
       </div>
-      <div class="main-responsabilities">
-        <div class="d-none d-lg-block">
-          <p [innerHTML]="project.lead"></p>
-          <ng-container *ngIf="project.open">
-            <p *ngFor="let paragraph of project.rest" class="more" [innerHTML]="paragraph"></p>
-          </ng-container>
-          <button
-            *ngIf="project.rest.length"
-            type="button"
-            class="text-button"
-            [attr.aria-expanded]="project.open"
-            (click)="project.open = !project.open"
-          >
-            {{ (project.open ? "ui.read_less" : "ui.read_more") | translate }}
-          </button>
+    </div>
+    <div class="projects">
+      @for (project of projects; track project) {
+        <div class="experience-project" data-aos="fade-left">
+          <h4 class="project-title">{{ project.title }}</h4>
+          <div class="chips">
+            @for (technology of project.technologies; track technology) {
+              <span class="chip">{{ technology }}</span>
+            }
+          </div>
+          <div class="main-responsabilities">
+            <div class="d-none d-lg-block">
+              <p [innerHTML]="project.lead"></p>
+              @if (project.open) {
+                @for (paragraph of project.rest; track paragraph) {
+                  <p class="more" [innerHTML]="paragraph"></p>
+                }
+              }
+              @if (project.rest.length) {
+                <button
+                  type="button"
+                  class="text-button"
+                  [attr.aria-expanded]="project.open"
+                  (click)="project.open = !project.open"
+                >
+                  {{
+                    (project.open ? "ui.read_less" : "ui.read_more") | translate
+                  }}
+                </button>
+              }
+            </div>
+            <div class="d-lg-none" [innerHTML]="project.shortDescription"></div>
+          </div>
         </div>
-        <div class="d-lg-none" [innerHTML]="project.shortDescription"></div>
-      </div>
+      }
     </div>
-  </div>
-</article>
+  </article>
+}

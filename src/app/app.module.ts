@@ -1,13 +1,22 @@
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { BrowserModule } from '@angular/platform-browser';
-import { NgModule } from '@angular/core';
+import { NgModule, provideZoneChangeDetection } from '@angular/core';
 
 import { TranslateLoader, TranslateModule } from '@ngx-translate/core';
 import { TranslateHttpLoader } from '@ngx-translate/http-loader';
-import { HttpClient, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
-import { NgxBootstrapIconsModule, linkedin, instagram, github, filePdf } from 'ngx-bootstrap-icons';
+import {
+  HttpClient,
+  provideHttpClient,
+  withInterceptorsFromDi,
+} from '@angular/common/http';
+import {
+  NgxBootstrapIconsModule,
+  linkedin,
+  instagram,
+  github,
+  filePdf,
+} from 'ngx-bootstrap-icons';
 import { PdfViewerModule } from 'ng2-pdf-viewer';
-
 
 import { AppComponent } from './app.component';
 import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
@@ -22,34 +31,45 @@ import { PhoneComponent } from './shared/phone/phone.component';
 import { PdfViewerComponent } from './shared/pdf-viewer/pdf-viewer.component';
 
 const icons = {
-  linkedin, instagram, github, filePdf
+  linkedin,
+  instagram,
+  github,
+  filePdf,
 };
-@NgModule({ declarations: [
-        AppComponent,
-        CoursesComponent,
-        HoursAvgPipe,
-        HeaderComponent,
-        FooterComponent,
-        HomeComponent,
-        ExperienceComponent,
-        PdfViewerComponent,
-        ProjectsComponent,
-        PhoneComponent,
-    ],
-    bootstrap: [AppComponent], imports: [BrowserModule,
-        NgxBootstrapIconsModule.pick(icons),
-        TranslateModule.forRoot({
-            loader: {
-                provide: TranslateLoader,
-                useFactory: httpTranslateLoader,
-                deps: [HttpClient]
-            }
-        }),
-        NgbModule,
-        PdfViewerModule], providers: [provideHttpClient(withInterceptorsFromDi())] })
-export class AppModule { }
+@NgModule({
+  declarations: [
+    AppComponent,
+    CoursesComponent,
+    HoursAvgPipe,
+    HeaderComponent,
+    FooterComponent,
+    HomeComponent,
+    ExperienceComponent,
+    PdfViewerComponent,
+    ProjectsComponent,
+    PhoneComponent,
+  ],
+  bootstrap: [AppComponent],
+  imports: [
+    BrowserModule,
+    NgxBootstrapIconsModule.pick(icons),
+    TranslateModule.forRoot({
+      loader: {
+        provide: TranslateLoader,
+        useFactory: httpTranslateLoader,
+        deps: [HttpClient],
+      },
+    }),
+    NgbModule,
+    PdfViewerModule,
+  ],
+  providers: [provideHttpClient(withInterceptorsFromDi())],
+})
+export class AppModule {}
 
-platformBrowserDynamic().bootstrapModule(AppModule);
+platformBrowserDynamic().bootstrapModule(AppModule, {
+  applicationProviders: [provideZoneChangeDetection()],
+});
 
 export function httpTranslateLoader(http: HttpClient) {
   return new TranslateHttpLoader(http);
