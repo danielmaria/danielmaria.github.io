@@ -8,6 +8,7 @@ import {
   HttpClient,
   provideHttpClient,
   withInterceptorsFromDi,
+  withXhr,
 } from '@angular/common/http';
 import {
   NgxBootstrapIconsModule,
@@ -63,7 +64,7 @@ const icons = {
     NgbModule,
     PdfViewerModule,
   ],
-  providers: [provideHttpClient(withInterceptorsFromDi())],
+  providers: [provideHttpClient(withXhr(), withInterceptorsFromDi())],
 })
 export class AppModule {}
 

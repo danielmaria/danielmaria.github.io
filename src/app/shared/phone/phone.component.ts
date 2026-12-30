@@ -1,11 +1,20 @@
-import { AfterViewInit, Component, ElementRef, Input, OnDestroy, ViewChild } from '@angular/core';
+import {
+  AfterViewInit,
+  Component,
+  ElementRef,
+  Input,
+  OnDestroy,
+  ViewChild,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 
 /** A phone frame that plays a project's screen recording while it is on screen. */
 @Component({
-    selector: 'app-phone',
-    templateUrl: './phone.component.html',
-    styleUrls: ['./phone.component.css'],
-    standalone: false
+  selector: 'app-phone',
+  templateUrl: './phone.component.html',
+  styleUrls: ['./phone.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  standalone: false,
 })
 export class PhoneComponent implements AfterViewInit, OnDestroy {
   @Input() media?: string;
@@ -37,7 +46,7 @@ export class PhoneComponent implements AfterViewInit, OnDestroy {
           this.play(video);
         }
       },
-      { threshold: 0.4 }
+      { threshold: 0.4 },
     );
     this.observer.observe(video);
   }
